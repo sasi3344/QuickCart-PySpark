@@ -1,0 +1,8 @@
+issue_id,metric,before,after
+T01,Runtime (sec) [naive vs salted],0.2752,0.3922
+T02,Parquet file count,144,12
+T02,Avg file size (KB),34.07,327.68
+T03/T07,Joined row count,99961,94289
+T03/T07,Total net_sales (INR),2670173346.04,2517679823.81
+T05,Join runtime (sec) [SMJ vs BHJ],0.685,0.5523
+T08,Rows after 2x run [append vs overwrite],10000,5000

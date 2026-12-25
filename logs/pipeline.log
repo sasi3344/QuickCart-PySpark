@@ -1,0 +1,106 @@
+2026-12-25 10:21:16 | INFO    | batch_2025_v1 | quickcart.pipeline | ============================================================
+2026-12-25 10:21:16 | INFO    | batch_2025_v1 | quickcart.pipeline | Starting QuickCart PySpark Pipeline | batch_id=batch_2025_v1
+2026-12-25 10:21:16 | INFO    | batch_2025_v1 | quickcart.pipeline | ============================================================
+2026-12-25 10:21:16 | INFO    | batch_2025_v1 | quickcart.data_generator | Generating realistic QuickCart datasets (seed=42, base_orders=100000)...
+2026-12-25 10:21:38 | INFO    | batch_2025_v1 | quickcart.data_generator | Generated datasets: orders=101500, customers=12000, products=600, payments=62327, deliveries=60047
+2026-12-25 10:21:38 | INFO    | batch_2025_v1 | quickcart.spark_session | Configured JAVA_HOME=C:\Program Files\Java\jdk-21
+2026-12-25 10:21:38 | INFO    | batch_2025_v1 | quickcart.spark_session | Windows local FS shim active: C:\Users\sasid\.gemini\antigravity\scratch\QuickCart_PySpark_Project\tools\win-local-fs.jar
+2026-12-25 10:21:57 | INFO    | batch_2025_v1 | quickcart.spark_session | SparkSession created | app=QuickCart_PySpark_Pipeline_batch_2025_v1 | spark=4.2.0 | master=local[*] | ui=http://127.0.0.1:4040
+2026-12-25 10:21:57 | INFO    | batch_2025_v1 | quickcart.ingestion | === STAGE: DISTRIBUTED DATA INGESTION ===
+2026-12-25 10:22:05 | ERROR   | batch_2025_v1 | quickcart.pipeline | Pipeline failed!
+Traceback (most recent call last):
+  File "C:\Users\sasid\.gemini\antigravity\scratch\QuickCart_PySpark_Project\src\pipeline.py", line 204, in run_pipeline
+    raw_dfs, ingestion_stats = ingest_all_datasets(spark, config, save_stats=True)
+  File "C:\Users\sasid\.gemini\antigravity\scratch\QuickCart_PySpark_Project\src\ingestion.py", line 194, in ingest_all_datasets
+    corrupt_count = df.filter(F.col("_corrupt_record").isNotNull()).count()
+  File "C:\Users\sasid\AppData\Local\Programs\Python\Python310\lib\site-packages\pyspark\sql\classic\dataframe.py", line 499, in count
+    return int(self._jdf.count())
+  File "C:\Users\sasid\AppData\Local\Programs\Python\Python310\lib\site-packages\py4j\java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+  File "C:\Users\sasid\AppData\Local\Programs\Python\Python310\lib\site-packages\pyspark\errors\exceptions\captured.py", line 257, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [UNSUPPORTED_FEATURE.QUERY_ONLY_CORRUPT_RECORD_COLUMN] The feature is not supported: Queries from raw JSON/CSV/XML files are disallowed when the
+referenced columns only include the internal corrupt record column
+(named `_corrupt_record` by default). For example:
+`spark.read.schema(schema).json(file).filter($"_corrupt_record".isNotNull).count()`
+and `spark.read.schema(schema).json(file).select("_corrupt_record").show()`.
+Instead, you can cache or save the parsed results and then send the same query.
+For example, `val df = spark.read.schema(schema).json(file).cache()` and then
+`df.filter($"_corrupt_record".isNotNull).count()`. SQLSTATE: 0A000
+2026-12-25 10:22:05 | INFO    | batch_2025_v1 | quickcart.pipeline | SparkSession stopped cleanly.
+2026-12-25 10:22:23 | INFO    | batch_2025_v1 | quickcart.pipeline | ============================================================
+2026-12-25 10:22:23 | INFO    | batch_2025_v1 | quickcart.pipeline | Starting QuickCart PySpark Pipeline | batch_id=batch_2025_v1
+2026-12-25 10:22:23 | INFO    | batch_2025_v1 | quickcart.pipeline | ============================================================
+2026-12-25 10:22:23 | INFO    | batch_2025_v1 | quickcart.pipeline | Raw CSV datasets already exist; skipping generation (use --regenerate-raw to rebuild).
+2026-12-25 10:22:23 | INFO    | batch_2025_v1 | quickcart.spark_session | Configured JAVA_HOME=C:\Program Files\Java\jdk-21
+2026-12-25 10:22:23 | INFO    | batch_2025_v1 | quickcart.spark_session | Windows local FS shim active: C:\Users\sasid\.gemini\antigravity\scratch\QuickCart_PySpark_Project\tools\win-local-fs.jar
+2026-12-25 10:22:40 | INFO    | batch_2025_v1 | quickcart.spark_session | SparkSession created | app=QuickCart_PySpark_Pipeline_batch_2025_v1 | spark=4.2.0 | master=local[*] | ui=http://127.0.0.1:4040
+2026-12-25 10:22:40 | INFO    | batch_2025_v1 | quickcart.ingestion | === STAGE: DISTRIBUTED DATA INGESTION ===
+2026-12-25 10:22:53 | INFO    | batch_2025_v1 | quickcart.ingestion | Ingested orders     | rows= 101500 | cols= 9 | corrupt=0 | total_null_cells=2278
+2026-12-25 10:22:54 | INFO    | batch_2025_v1 | quickcart.ingestion | Ingested customers  | rows=  12000 | cols= 6 | corrupt=0 | total_null_cells=54
+2026-12-25 10:22:55 | INFO    | batch_2025_v1 | quickcart.ingestion | Ingested products   | rows=    600 | cols= 6 | corrupt=0 | total_null_cells=0
+2026-12-25 10:22:56 | INFO    | batch_2025_v1 | quickcart.ingestion | Ingested payments   | rows=  62327 | cols= 6 | corrupt=0 | total_null_cells=0
+2026-12-25 10:22:57 | INFO    | batch_2025_v1 | quickcart.ingestion | Ingested deliveries | rows=  60047 | cols= 6 | corrupt=0 | total_null_cells=13825
+2026-12-25 10:22:57 | INFO    | batch_2025_v1 | quickcart.ingestion | Saved ingestion statistics to C:\Users\sasid\.gemini\antigravity\scratch\QuickCart_PySpark_Project\output\quality_reports\ingestion_stats.json
+2026-12-25 10:22:57 | INFO    | batch_2025_v1 | quickcart.data_quality | === STAGE: DATA QUALITY & CLEANSING ===
+2026-12-25 10:23:21 | INFO    | batch_2025_v1 | quickcart.data_quality | DQ orders     | total= 101500 | valid=  94289 | rejected= 7211
+2026-12-25 10:23:21 | INFO    | batch_2025_v1 | quickcart.data_quality | DQ customers  | total=  12000 | valid=  12000 | rejected=    0
+2026-12-25 10:23:21 | INFO    | batch_2025_v1 | quickcart.data_quality | DQ products   | total=    600 | valid=    600 | rejected=    0
+2026-12-25 10:23:21 | INFO    | batch_2025_v1 | quickcart.data_quality | DQ payments   | total=  62327 | valid=  62040 | rejected=  287
+2026-12-25 10:23:21 | INFO    | batch_2025_v1 | quickcart.data_quality | DQ deliveries | total=  60047 | valid=  59926 | rejected=  121
+2026-12-25 10:23:21 | INFO    | batch_2025_v1 | quickcart.transformations | Computing gross_amount, discount_amount, net_sales, and calendar attributes...
+2026-12-25 10:23:21 | INFO    | batch_2025_v1 | quickcart.joins | === STAGE: MULTI-SOURCE DATA INTEGRATION ===
+2026-12-25 10:23:32 | INFO    | batch_2025_v1 | quickcart.joins | Integration check OK | pre_rows=94289 | post_rows=94289 | pre_sales=2517679823.81 | post_sales=2517679823.81 | diff=0.00
+2026-12-25 10:23:41 | INFO    | batch_2025_v1 | quickcart.joins | Unmatched summary | missing_cust=790 | missing_prod=588 | missing_pay=3627 | orphan_pay=2074 | multi_pay=3678 | missing_del=2872 | orphan_del=1763
+2026-12-25 10:23:41 | INFO    | batch_2025_v1 | quickcart.aggregations | === STAGE: BUSINESS AGGREGATIONS ===
+2026-12-25 10:23:46 | INFO    | batch_2025_v1 | quickcart.aggregations | Business aggregations completed successfully.
+2026-12-25 10:23:46 | INFO    | batch_2025_v1 | quickcart.window_functions | === STAGE: WINDOW FUNCTIONS ===
+2026-12-25 10:23:51 | INFO    | batch_2025_v1 | quickcart.window_functions | Window metrics ready | top_prod_rows=100 | top_cust_rows=150 | running_days=365 | latest_ord_custs=12700
+2026-12-25 10:24:20 | INFO    | batch_2025_v1 | quickcart.storage | === STAGE: PARQUET STORAGE & VERIFICATION ===
+2026-12-25 10:24:25 | INFO    | batch_2025_v1 | quickcart.storage | Parquet clean_orders           | rows=  94289 | files=12 | size=2.209 MB | partitions=['order_month'] | verified=True
+2026-12-25 10:24:28 | INFO    | batch_2025_v1 | quickcart.storage | Parquet integrated_orders      | rows=  94289 | files=12 | size=8.326 MB | partitions=['order_month'] | verified=True
+2026-12-25 10:24:30 | INFO    | batch_2025_v1 | quickcart.storage | Parquet daily_revenue          | rows=    365 | files= 1 | size=0.023 MB | partitions=none | verified=True
+2026-12-25 10:24:32 | INFO    | batch_2025_v1 | quickcart.storage | Parquet monthly_revenue        | rows=     12 | files= 1 | size=0.004 MB | partitions=none | verified=True
+2026-12-25 10:24:34 | INFO    | batch_2025_v1 | quickcart.storage | Parquet product_performance    | rows=   1170 | files= 1 | size=0.047 MB | partitions=none | verified=True
+2026-12-25 10:24:37 | INFO    | batch_2025_v1 | quickcart.storage | Parquet customer_performance   | rows=  12701 | files= 1 | size=0.430 MB | partitions=none | verified=True
+2026-12-25 10:24:38 | INFO    | batch_2025_v1 | quickcart.storage | Parquet payment_summary        | rows=      4 | files= 1 | size=0.002 MB | partitions=none | verified=True
+2026-12-25 10:24:40 | INFO    | batch_2025_v1 | quickcart.storage | Parquet delivery_summary       | rows=      6 | files= 1 | size=0.001 MB | partitions=none | verified=True
+2026-12-25 10:24:40 | INFO    | batch_2025_v1 | quickcart.storage | Writing data/processed/{clean,rejected,integrated} zones...
+2026-12-25 10:24:52 | INFO    | batch_2025_v1 | quickcart.storage | Processed zones written successfully.
+2026-12-25 10:24:52 | INFO    | batch_2025_v1 | quickcart.sql_analytics | === STAGE: SPARK SQL ANALYTICS ===
+2026-12-25 10:24:53 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 01_total_sales_kpi                   | rows=1
+2026-12-25 10:24:54 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 02_daily_revenue                     | rows=365
+2026-12-25 10:24:56 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 03_monthly_revenue                   | rows=12
+2026-12-25 10:24:57 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 04_category_performance              | rows=10
+2026-12-25 10:24:58 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 05_channel_performance               | rows=2
+2026-12-25 10:24:59 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 06_top_10_products_per_category      | rows=100
+2026-12-25 10:25:00 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 07_top_10_customers_per_city         | rows=150
+2026-12-25 10:25:01 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 08_customer_lifetime_value_segments  | rows=5
+2026-12-25 10:25:03 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 09_payment_reconciliation            | rows=5
+2026-12-25 10:25:04 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 10_delivery_performance              | rows=7
+2026-12-25 10:25:06 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL 11_data_quality_issues               | rows=26
+2026-12-25 10:25:12 | INFO    | batch_2025_v1 | quickcart.sql_analytics | SQL ranking verification | products_match=True | customers_match=True
+2026-12-25 10:25:12 | INFO    | batch_2025_v1 | quickcart.performance | === STAGE: PERFORMANCE INVESTIGATION & OPTIMISATION LAB ===
+2026-12-25 10:25:12 | INFO    | batch_2025_v1 | quickcart.performance | Running T01 - Data Skew investigation...
+2026-12-25 10:25:13 | INFO    | batch_2025_v1 | quickcart.performance | Running T02 - Too Many Small Files investigation...
+2026-12-25 10:25:16 | INFO    | batch_2025_v1 | quickcart.performance | Running T03/T07 - Unexpected Row Multiplication & Incorrect Aggregation...
+2026-12-25 10:25:21 | INFO    | batch_2025_v1 | quickcart.performance | Running T05 - Broadcast Hash Join vs Sort-Merge Join...
+2026-12-25 10:25:22 | INFO    | batch_2025_v1 | quickcart.performance | Running T08 - Rerun Duplicate Prevention...
+2026-12-25 10:25:24 | INFO    | batch_2025_v1 | quickcart.performance | Performance lab completed; evidence saved to C:\Users\sasid\.gemini\antigravity\scratch\QuickCart_PySpark_Project\output\performance
+2026-12-25 10:25:24 | INFO    | batch_2025_v1 | quickcart.extensions | Running Extension A1 - SCD Type 2 Customer History...
+2026-12-25 10:30:51 | INFO    | batch_2025_v1 | quickcart.extensions | A1 SCD2 complete | init=12000 | final_rows=12007 | current=12002 | historical=5
+2026-12-25 10:30:51 | INFO    | batch_2025_v1 | quickcart.extensions | Running Extension A2 - Incremental Processing with Watermark...
+2026-12-25 10:32:19 | INFO    | batch_2025_v1 | quickcart.extensions | A2 Incremental complete | B1=94289 | B2_new=3 (total=94292) | B2_rerun_new=0 (total=94292, idempotent=True)
+2026-12-25 10:32:19 | INFO    | batch_2025_v1 | quickcart.reconciliation | === STAGE: DATA RECONCILIATION ===
+2026-12-25 10:32:25 | INFO    | batch_2025_v1 | quickcart.reconciliation | Reconciliation complete | all_checks_passed=True
+2026-12-25 10:32:25 | INFO    | batch_2025_v1 | quickcart.reconciliation |   [PASS] Orders Raw = Clean + Rejected | expected=101500 | actual=101500
+2026-12-25 10:32:25 | INFO    | batch_2025_v1 | quickcart.reconciliation |   [PASS] Duplicate Order-Line Keys in Clean Output | expected=0 | actual=0
+2026-12-25 10:32:25 | INFO    | batch_2025_v1 | quickcart.reconciliation |   [PASS] Joined Order Lines vs Clean Order Lines (No Fan-Out) | expected=94289 | actual=94289
+2026-12-25 10:32:25 | INFO    | batch_2025_v1 | quickcart.reconciliation |   [PASS] Net Sales Pre-Integration vs Post-Integration | expected=2517679823.81 | actual=2517679823.81
+2026-12-25 10:32:25 | INFO    | batch_2025_v1 | quickcart.reconciliation |   [PASS] Integrated Parquet Read-Back Row Count | expected=94289 | actual=94289
+2026-12-25 10:32:25 | INFO    | batch_2025_v1 | quickcart.reconciliation |   [PASS] Integrated Parquet Read-Back Net Sales | expected=2517679823.81 | actual=2517679823.81
+2026-12-25 10:32:28 | INFO    | batch_2025_v1 | quickcart.pipeline | Saved presentation charts to C:\Users\sasid\.gemini\antigravity\scratch\QuickCart_PySpark_Project\output\charts
+2026-12-25 10:32:28 | INFO    | batch_2025_v1 | quickcart.pipeline | ============================================================
+2026-12-25 10:32:28 | INFO    | batch_2025_v1 | quickcart.pipeline | PIPELINE COMPLETED SUCCESSFULLY | duration=604.86s | recon_pass=True | parquet_match=True
+2026-12-25 10:32:28 | INFO    | batch_2025_v1 | quickcart.pipeline | ============================================================
+2026-12-25 10:32:30 | INFO    | batch_2025_v1 | quickcart.pipeline | SparkSession stopped cleanly.

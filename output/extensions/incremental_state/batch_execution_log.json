@@ -1,0 +1,29 @@
+[
+  {
+    "batch_id": "BATCH_001",
+    "status": "SUCCESS",
+    "watermark_before": null,
+    "rows_received": 94289,
+    "rows_accepted_after_wm": 94289,
+    "store_rows_after_merge": 94289,
+    "watermark_after": "2025-12-31"
+  },
+  {
+    "batch_id": "BATCH_002",
+    "status": "SUCCESS",
+    "watermark_before": "2025-12-31",
+    "rows_received": 5,
+    "rows_accepted_after_wm": 3,
+    "store_rows_after_merge": 94292,
+    "watermark_after": "2026-01-01"
+  },
+  {
+    "batch_id": "BATCH_002_RERUN",
+    "status": "SUCCESS_IDEMPOTENT",
+    "watermark_before": "2026-01-01",
+    "rows_received": 5,
+    "rows_accepted_after_wm": 0,
+    "store_rows_after_merge": 94292,
+    "watermark_after": "2026-01-01"
+  }
+]

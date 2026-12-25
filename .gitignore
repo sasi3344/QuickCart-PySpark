@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Spark temporary metadata
+derby.log
+metastore_db/
+spark-warehouse/
+tools/classes/
+*.crc
+_SUCCESS
+
+# OS
+.DS_Store
+Thumbs.db

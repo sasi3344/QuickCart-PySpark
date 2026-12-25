@@ -1,0 +1,192 @@
+{
+  "stage_counts": [
+    {
+      "dataset": "orders",
+      "source_rows": 101500,
+      "accepted_rows": 94289,
+      "rejected_rows": 7211,
+      "accounted_delta": 0,
+      "status": "PASS",
+      "explanation": "All source rows accounted for (accepted + rejected = source)."
+    },
+    {
+      "dataset": "customers",
+      "source_rows": 12000,
+      "accepted_rows": 12000,
+      "rejected_rows": 0,
+      "accounted_delta": 0,
+      "status": "PASS",
+      "explanation": "All source rows accounted for (accepted + rejected = source)."
+    },
+    {
+      "dataset": "products",
+      "source_rows": 600,
+      "accepted_rows": 600,
+      "rejected_rows": 0,
+      "accounted_delta": 0,
+      "status": "PASS",
+      "explanation": "All source rows accounted for (accepted + rejected = source)."
+    },
+    {
+      "dataset": "payments",
+      "source_rows": 62327,
+      "accepted_rows": 62040,
+      "rejected_rows": 287,
+      "accounted_delta": 0,
+      "status": "PASS",
+      "explanation": "All source rows accounted for (accepted + rejected = source)."
+    },
+    {
+      "dataset": "deliveries",
+      "source_rows": 60047,
+      "accepted_rows": 59926,
+      "rejected_rows": 121,
+      "accounted_delta": 0,
+      "status": "PASS",
+      "explanation": "All source rows accounted for (accepted + rejected = source)."
+    }
+  ],
+  "reconciliation_checks": [
+    {
+      "check_name": "Orders Raw = Clean + Rejected",
+      "expected": 101500,
+      "actual": 101500,
+      "difference": 0,
+      "status": "PASS",
+      "notes": "No raw order row lost during cleansing or deduplication."
+    },
+    {
+      "check_name": "Duplicate Order-Line Keys in Clean Output",
+      "expected": 0,
+      "actual": 0,
+      "difference": 0,
+      "status": "PASS",
+      "notes": "1500 duplicate (order_id, product_id) rows quarantined to rejected/orders."
+    },
+    {
+      "check_name": "Joined Order Lines vs Clean Order Lines (No Fan-Out)",
+      "expected": 94289,
+      "actual": 94289,
+      "difference": 0,
+      "status": "PASS",
+      "notes": "Payments & deliveries aggregated to order_id grain before LEFT JOIN."
+    },
+    {
+      "check_name": "Net Sales Pre-Integration vs Post-Integration",
+      "expected": 2517679823.81,
+      "actual": 2517679823.81,
+      "difference": 0.0,
+      "status": "PASS",
+      "notes": "Exact revenue preservation across multi-table joins."
+    },
+    {
+      "check_name": "Integrated Parquet Read-Back Row Count",
+      "expected": 94289,
+      "actual": 94289,
+      "difference": 0,
+      "status": "PASS",
+      "notes": "Partitioned Parquet read-back matches in-memory integrated DataFrame."
+    },
+    {
+      "check_name": "Integrated Parquet Read-Back Net Sales",
+      "expected": 2517679823.81,
+      "actual": 2517679823.81,
+      "difference": 0.0,
+      "status": "PASS",
+      "notes": "No floating-point or partition loss after Parquet round-trip."
+    }
+  ],
+  "exception_summary": [
+    {
+      "metric": "unique_clean_orders",
+      "count": 59915,
+      "treatment": "Order-level denominator for payment/delivery reconciliation."
+    },
+    {
+      "metric": "duplicate_order_line_keys_quarantined",
+      "count": 1500,
+      "treatment": "First row kept; duplicates routed to data/processed/rejected/orders."
+    },
+    {
+      "metric": "order_lines_missing_customer_master",
+      "count": 790,
+      "treatment": "Retained via LEFT JOIN with customer_matched_flag=false."
+    },
+    {
+      "metric": "order_lines_missing_product_master",
+      "count": 588,
+      "treatment": "Retained via LEFT JOIN with category_filled='Unknown Product'."
+    },
+    {
+      "metric": "orders_missing_payment_record",
+      "count": 3627,
+      "treatment": "Flagged MISSING_PAYMENT in payment_reconciliation report."
+    },
+    {
+      "metric": "orphan_payment_orders_no_order",
+      "count": 2074,
+      "treatment": "Captured via FULL OUTER JOIN as ORPHAN_PAYMENT_NO_ORDER."
+    },
+    {
+      "metric": "orders_with_multiple_payments",
+      "count": 3678,
+      "treatment": "Aggregated to 1 row per order_id (retry/split tracked) \u2014 prevents revenue inflation."
+    },
+    {
+      "metric": "orders_missing_delivery_record",
+      "count": 2872,
+      "treatment": "Flagged MISSING_DELIVERY in delivery_reconciliation report."
+    },
+    {
+      "metric": "orphan_delivery_orders_no_order",
+      "count": 1763,
+      "treatment": "Captured via FULL OUTER JOIN as ORPHAN_DELIVERY_NO_ORDER."
+    },
+    {
+      "metric": "products_with_unexpected_category",
+      "count": 18,
+      "treatment": "Standardised to 'Uncategorised'; raw_category preserved & logged in DQ report."
+    }
+  ],
+  "payment_reconciliation_breakdown": [
+    {
+      "reconciliation_status": "MATCHED_EXACT",
+      "order_count": 44164
+    },
+    {
+      "reconciliation_status": "NON_SUCCESS_PAYMENT",
+      "order_count": 8538
+    },
+    {
+      "reconciliation_status": "MISSING_PAYMENT",
+      "order_count": 3627
+    },
+    {
+      "reconciliation_status": "MULTI_PAYMENT_ORDER",
+      "order_count": 3586
+    },
+    {
+      "reconciliation_status": "ORPHAN_PAYMENT_NO_ORDER",
+      "order_count": 2074
+    }
+  ],
+  "delivery_reconciliation_breakdown": [
+    {
+      "reconciliation_status": "MATCHED",
+      "order_count": 55953
+    },
+    {
+      "reconciliation_status": "MISSING_DELIVERY",
+      "order_count": 2872
+    },
+    {
+      "reconciliation_status": "ORPHAN_DELIVERY_NO_ORDER",
+      "order_count": 1763
+    },
+    {
+      "reconciliation_status": "MULTI_DELIVERY_ATTEMPT",
+      "order_count": 1090
+    }
+  ],
+  "all_checks_passed": true
+}

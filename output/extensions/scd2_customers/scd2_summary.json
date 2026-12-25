@@ -1,0 +1,17 @@
+{
+  "extension": "A1_SCD_TYPE_2",
+  "initial_customers": 12000,
+  "changed_customers_simulated": 5,
+  "new_customers_added": 2,
+  "final_total_versions": 12007,
+  "final_current_rows": 12002,
+  "final_closed_historical_rows": 5,
+  "sample_changed_ids": [
+    "CUST-000001",
+    "CUST-000002",
+    "CUST-000003",
+    "CUST-000004",
+    "CUST-000005"
+  ],
+  "sample_history_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\extensions\\scd2_customers\\scd2_change_history_sample.csv"
+}

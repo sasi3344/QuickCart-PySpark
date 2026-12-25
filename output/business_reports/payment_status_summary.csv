@@ -1,0 +1,5 @@
+payment_status,payment_records,distinct_orders,total_payment_amount,avg_payment_amount,record_share_pct
+SUCCESS,48787,48787,2001092449.15,41016.92,78.64
+FAILED,6346,6346,261581977.29,41219.98,10.23
+REFUNDED,3497,3497,134375955.88,38426.07,5.64
+PENDING,3410,3410,136255825.51,39957.72,5.5

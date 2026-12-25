@@ -1,0 +1,3 @@
+channel,total_orders,unique_customers,total_order_lines,units_sold,gross_sales,total_discount,net_sales,avg_order_value,revenue_share_pct
+Mobile App,37194,11922,58470,112040,1693545451.47,139904316.43,1553641135.04,41771.28,61.71
+Website,22721,10450,35819,68673,1051679806.7,87641117.93,964038688.77,42429.41,38.29

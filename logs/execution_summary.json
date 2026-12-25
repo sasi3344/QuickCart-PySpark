@@ -1,0 +1,263 @@
+{
+  "batch_id": "batch_2025_v1",
+  "started_utc": "2026-12-25T04:52:23.396733+00:00",
+  "status": "SUCCESS",
+  "stage_timings_sec": {
+    "data_generation": 0.0,
+    "spark_init": 17.24,
+    "ingestion": 17.25,
+    "data_quality": 23.39,
+    "transformations": 0.18,
+    "integration": 19.74,
+    "aggregations": 5.37,
+    "window_functions": 4.86,
+    "business_csv_exports": 29.1,
+    "parquet_storage": 31.56,
+    "sql_analytics": 20.07,
+    "performance_lab": 12.38,
+    "extensions": 415.0,
+    "reconciliation": 5.71,
+    "charts": 2.76
+  },
+  "spark_version": "4.2.0",
+  "ingestion_row_counts": {
+    "orders": 101500,
+    "customers": 12000,
+    "products": 600,
+    "payments": 62327,
+    "deliveries": 60047
+  },
+  "data_quality": {
+    "orders": {
+      "total": 101500,
+      "valid": 94289,
+      "rejected": 7211
+    },
+    "customers": {
+      "total": 12000,
+      "valid": 12000,
+      "rejected": 0,
+      "attribute_issues": 89
+    },
+    "products": {
+      "total": 600,
+      "valid": 600,
+      "rejected": 0,
+      "attribute_issues": 22,
+      "unexpected_categories": 18
+    },
+    "payments": {
+      "total": 62327,
+      "valid": 62040,
+      "rejected": 287
+    },
+    "deliveries": {
+      "total": 60047,
+      "valid": 59926,
+      "rejected": 121
+    }
+  },
+  "orders_rejected_by_category": {
+    "INVALID_NUMERIC": 2731,
+    "MALFORMED_DATE": 1012,
+    "NULL_BUSINESS_KEY": 1968,
+    "DUPLICATE_KEY": 1500
+  },
+  "join_checks": {
+    "pre_join_order_lines": 94289,
+    "post_join_order_lines": 94289,
+    "row_multiplication_delta": 0,
+    "pre_join_net_sales": 2517679823.81,
+    "post_join_net_sales": 2517679823.81,
+    "net_sales_diff": 0.0,
+    "unique_clean_orders": 59915,
+    "missing_customer_lines": 790,
+    "missing_product_lines": 588,
+    "missing_payment_orders": 3627,
+    "unmatched_orphan_payment_orders": 2074,
+    "multi_payment_orders": 3678,
+    "missing_delivery_orders": 2872,
+    "unmatched_orphan_delivery_orders": 1763
+  },
+  "parquet_verification_all_match": true,
+  "sql_analytics": {
+    "queries_executed": 11,
+    "top_10_products_sql_vs_df_match": true,
+    "top_10_customers_sql_vs_df_match": true,
+    "details": {
+      "01_total_sales_kpi": {
+        "row_count": 1,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\01_total_sales_kpi.csv"
+      },
+      "02_daily_revenue": {
+        "row_count": 365,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\02_daily_revenue.csv"
+      },
+      "03_monthly_revenue": {
+        "row_count": 12,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\03_monthly_revenue.csv"
+      },
+      "04_category_performance": {
+        "row_count": 10,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\04_category_performance.csv"
+      },
+      "05_channel_performance": {
+        "row_count": 2,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\05_channel_performance.csv"
+      },
+      "06_top_10_products_per_category": {
+        "row_count": 100,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\06_top_10_products_per_category.csv"
+      },
+      "07_top_10_customers_per_city": {
+        "row_count": 150,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\07_top_10_customers_per_city.csv"
+      },
+      "08_customer_lifetime_value_segments": {
+        "row_count": 5,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\08_customer_lifetime_value_segments.csv"
+      },
+      "09_payment_reconciliation": {
+        "row_count": 5,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\09_payment_reconciliation.csv"
+      },
+      "10_delivery_performance": {
+        "row_count": 7,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\10_delivery_performance.csv"
+      },
+      "11_data_quality_issues": {
+        "row_count": 26,
+        "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\11_data_quality_issues.csv"
+      }
+    }
+  },
+  "performance_lab": {
+    "T01_data_skew": {
+      "issue_id": "T01",
+      "title": "Data Skew (City Distribution & Salting)",
+      "top_city": "Mumbai",
+      "top_city_rows": 39206,
+      "top_city_share_pct": 41.58,
+      "min_city_rows": 3614,
+      "skew_ratio_max_to_min": 10.85,
+      "salt_buckets": 8,
+      "before_naive_sec": 0.2752,
+      "after_salted_sec": 0.3922,
+      "results_identical": true,
+      "diagnosis": "Mumbai holds 41.58% of all order lines (10.85x larger than the smallest city). On a cluster with large data, a single reducer partition receives far more keys (straggler task).",
+      "note": "On a single local machine with ~100k rows and AQE enabled, Spark's partial hash-aggregation already reduces most skew before the shuffle, so salting adds slight overhead at small scale but shines on multi-node clusters with multi-GB skewed joins."
+    },
+    "T02_small_files": {
+      "issue_id": "T02",
+      "title": "Too Many Small Parquet Files",
+      "before_file_count": 144,
+      "before_size_mb": 4.791,
+      "before_avg_file_kb": 34.07,
+      "before_write_sec": 1.625,
+      "before_read_sec": 0.5081,
+      "after_file_count": 12,
+      "after_size_mb": 3.84,
+      "after_avg_file_kb": 327.68,
+      "after_write_sec": 0.633,
+      "after_read_sec": 0.3181,
+      "file_count_reduction_pct": 91.67,
+      "diagnosis": "Over-partitioning before partitionBy('order_month') created 144 tiny Parquet files. Repartitioning by 'order_month' reduced file count to 12 (91.67% fewer files)."
+    },
+    "T03_T07_join_multiplication": {
+      "issue_id": "T03/T07",
+      "title": "Unexpected Row Multiplication & Inflated Revenue",
+      "baseline_rows": 94289,
+      "baseline_net_sales": 2517679823.81,
+      "before_buggy_rows": 99961,
+      "before_extra_rows_added": 5672,
+      "before_buggy_net_sales": 2670173346.04,
+      "before_sales_inflation": 152493522.23,
+      "before_sales_inflation_pct": 6.06,
+      "after_fixed_rows": 94289,
+      "after_fixed_net_sales": 2517679823.81,
+      "after_row_delta": 0,
+      "after_sales_delta": 0.0,
+      "diagnosis": "Direct join with payments multiplied orders by +5672 rows and inflated net_sales by Rs 152,493,522.23. Pre-aggregating payments to order_id grain restored exact row count and exact net_sales."
+    },
+    "T05_broadcast_join": {
+      "issue_id": "T05",
+      "title": "Slow Large-to-Small Join (Sort-Merge vs Broadcast Hash Join)",
+      "before_strategy": "SortMergeJoin (broadcast disabled)",
+      "before_sec": 0.685,
+      "after_strategy": "BroadcastHashJoin (broadcast products dim)",
+      "after_sec": 0.5523,
+      "speedup_ratio": 1.24,
+      "plan_contains_broadcast_after": true,
+      "plan_contains_smj_before": true
+    },
+    "T08_rerun_duplicates": {
+      "issue_id": "T08",
+      "title": "Rerun Duplicate Prevention (Append vs Idempotent Overwrite)",
+      "single_batch_rows": 5000,
+      "before_append_twice_rows": 10000,
+      "before_duplicate_inflation": 5000,
+      "after_idempotent_twice_rows": 5000,
+      "after_duplicate_inflation": 0
+    }
+  },
+  "extensions": {
+    "A1_SCD2": {
+      "extension": "A1_SCD_TYPE_2",
+      "initial_customers": 12000,
+      "changed_customers_simulated": 5,
+      "new_customers_added": 2,
+      "final_total_versions": 12007,
+      "final_current_rows": 12002,
+      "final_closed_historical_rows": 5,
+      "sample_changed_ids": [
+        "CUST-000001",
+        "CUST-000002",
+        "CUST-000003",
+        "CUST-000004",
+        "CUST-000005"
+      ],
+      "sample_history_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\extensions\\scd2_customers\\scd2_change_history_sample.csv"
+    },
+    "A2_Incremental": {
+      "state": {
+        "pipeline_name": "QuickCart_Incremental_Orders",
+        "latest_watermark_order_date": "2026-01-01",
+        "latest_batch_id": "BATCH_002_RERUN",
+        "total_rows_in_store": 94292,
+        "idempotent_rerun_verified": true
+      },
+      "batch_log": [
+        {
+          "batch_id": "BATCH_001",
+          "status": "SUCCESS",
+          "watermark_before": null,
+          "rows_received": 94289,
+          "rows_accepted_after_wm": 94289,
+          "store_rows_after_merge": 94289,
+          "watermark_after": "2025-12-31"
+        },
+        {
+          "batch_id": "BATCH_002",
+          "status": "SUCCESS",
+          "watermark_before": "2025-12-31",
+          "rows_received": 5,
+          "rows_accepted_after_wm": 3,
+          "store_rows_after_merge": 94292,
+          "watermark_after": "2026-01-01"
+        },
+        {
+          "batch_id": "BATCH_002_RERUN",
+          "status": "SUCCESS_IDEMPOTENT",
+          "watermark_before": "2026-01-01",
+          "rows_received": 5,
+          "rows_accepted_after_wm": 0,
+          "store_rows_after_merge": 94292,
+          "watermark_after": "2026-01-01"
+        }
+      ]
+    }
+  },
+  "reconciliation_passed": true,
+  "total_duration_sec": 604.86,
+  "completed_utc": "2026-12-25T05:02:28.259301+00:00"
+}

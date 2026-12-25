@@ -1,0 +1,9 @@
+dataset,partition_cols,partition_dirs,parquet_files,size_mb,expected_rows,verified_rows,match
+clean_orders,order_month,12,12,2.209,94289,94289,True
+integrated_orders,order_month,12,12,8.326,94289,94289,True
+daily_revenue,,0,1,0.023,365,365,True
+monthly_revenue,,0,1,0.004,12,12,True
+product_performance,,0,1,0.047,1170,1170,True
+customer_performance,,0,1,0.43,12701,12701,True
+payment_summary,,0,1,0.002,4,4,True
+delivery_summary,,0,1,0.001,6,6,True

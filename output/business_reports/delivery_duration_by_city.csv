@@ -1,0 +1,16 @@
+city,delivered_orders,avg_delivery_days,min_delivery_days,max_delivery_days
+Delhi,1864,3.44,1,9
+Chennai,1712,3.44,1,9
+Bengaluru,1787,3.45,1,9
+Jaipur,1963,3.46,1,9
+Surat,2000,3.47,1,9
+Nagpur,1788,3.48,1,9
+Lucknow,1951,3.49,1,9
+Hyderabad,1933,3.49,1,9
+Ahmedabad,1936,3.5,1,9
+Pune,1681,3.51,1,9
+Chandigarh,1811,3.51,1,9
+Mumbai,18642,3.51,1,9
+Kolkata,1797,3.51,1,9
+Indore,1872,3.53,1,9
+Kochi,1917,3.55,1,9

@@ -1,0 +1,101 @@
+category,rn,product_id,product_name,units_sold,total_net_sales
+Beauty & Personal Care,1,PROD-00161,Forest Essentials Vitamin C Serum Series-777,318,837181.34
+Beauty & Personal Care,2,PROD-00263,Biotique Matte Lipstick Series-916,331,795323.19
+Beauty & Personal Care,3,PROD-00456,Plum Matte Lipstick Series-912,300,698427.84
+Beauty & Personal Care,4,PROD-00492,Lakme Sunscreen SPF 50 Series-526,308,689964.08
+Beauty & Personal Care,5,PROD-00051,Maybelline Hair Mask Series-473,296,660812.41
+Beauty & Personal Care,6,PROD-00234,Minimalist Matte Lipstick Series-384,327,645058.63
+Beauty & Personal Care,7,PROD-00409,Maybelline Kajal Series-218,315,634130.62
+Beauty & Personal Care,8,PROD-00519,Maybelline Sunscreen SPF 50 Series-655,277,591805.05
+Beauty & Personal Care,9,PROD-00546,Biotique Hair Mask Series-563,274,547812.97
+Beauty & Personal Care,10,PROD-00267,Lakme Sunscreen SPF 50 Series-890,377,532266.31
+Books & Stationery,1,PROD-00283,Parker Finance Guide Series-513,299,668714.14
+Books & Stationery,2,PROD-00271,Cello Hardcover Notebook Series-369,344,652755.82
+Books & Stationery,3,PROD-00116,Scholastic Finance Guide Series-604,298,641154.59
+Books & Stationery,4,PROD-00002,HarperCollins Hardcover Notebook Series-729,315,630455.29
+Books & Stationery,5,PROD-00063,Camlin Exam Prep Book Series-289,274,612028.71
+Books & Stationery,6,PROD-00059,Classmate Bestseller Novel Series-290,276,608289.48
+Books & Stationery,7,PROD-00272,HarperCollins Planner 2025 Series-818,263,594975.01
+Books & Stationery,8,PROD-00358,Classmate Planner 2025 Series-897,299,585872.63
+Books & Stationery,9,PROD-00424,Penguin Hardcover Notebook Series-749,282,579211.29
+Books & Stationery,10,PROD-00458,Moleskine Finance Guide Series-798,267,570897.99
+Electronics,1,PROD-00146,Realme Smartwatch Series-228,354,23038250.61
+Electronics,2,PROD-00223,Apple USB-C Charger Series-868,362,22905775.91
+Electronics,3,PROD-00507,HP Mechanical Keyboard Series-347,334,22520888.35
+Electronics,4,PROD-00171,Lenovo Power Bank Series-939,339,21672487.56
+Electronics,5,PROD-00336,Realme Power Bank Series-453,329,21563547.93
+Electronics,6,PROD-00316,Samsung Laptop Series-392,341,21445460.49
+Electronics,7,PROD-00243,Samsung USB-C Charger Series-140,367,21173824.67
+Electronics,8,PROD-00411,HP Mechanical Keyboard Series-502,314,21088370.0
+Electronics,9,PROD-00017,Samsung Power Bank Series-731,307,20916566.16
+Electronics,10,PROD-00241,Xiaomi Smartphone Series-112,342,20764407.06
+Fashion,1,PROD-00425,W Denim Jacket Series-746,336,2613416.27
+Fashion,2,PROD-00039,Puma Sneakers Series-983,320,2582233.16
+Fashion,3,PROD-00346,Van Heusen Formal Shirt Series-881,342,2534688.01
+Fashion,4,PROD-00250,Puma Hoodie Series-374,324,2500564.05
+Fashion,5,PROD-00585,Levi's Saree Series-745,344,2390339.09
+Fashion,6,PROD-00303,Puma Hoodie Series-736,291,2302929.86
+Fashion,7,PROD-00573,HRX Polo T-Shirt Series-771,301,2301087.14
+Fashion,8,PROD-00396,Biba Sneakers Series-374,306,2252683.22
+Fashion,9,PROD-00325,Allen Solly Hoodie Series-160,330,2228208.15
+Fashion,10,PROD-00347,Nike Saree Series-500,284,2124659.52
+Grocery & Essentials,1,PROD-00174,Fortune Oats 1kg Series-321,320,503580.92
+Grocery & Essentials,2,PROD-00184,Fortune Cow Ghee 1L Series-101,338,495370.84
+Grocery & Essentials,3,PROD-00394,Aashirvaad Filter Coffee Series-873,302,495324.18
+Grocery & Essentials,4,PROD-00566,Tata Basmati Rice 5kg Series-393,313,485658.97
+Grocery & Essentials,5,PROD-00200,Amul Almonds 500g Series-462,339,472178.53
+Grocery & Essentials,6,PROD-00092,Aashirvaad Cow Ghee 1L Series-480,320,467597.6
+Grocery & Essentials,7,PROD-00044,Nescafe Filter Coffee Series-506,293,463708.07
+Grocery & Essentials,8,PROD-00513,Amul Spice Combo Series-471,310,463664.8
+Grocery & Essentials,9,PROD-00547,Dabur Almonds 500g Series-738,327,447062.02
+Grocery & Essentials,10,PROD-00189,Saffola Cow Ghee 1L Series-728,279,422885.62
+Home & Kitchen,1,PROD-00270,Prestige Pressure Cooker Series-145,313,4183172.88
+Home & Kitchen,2,PROD-00341,Bajaj Thermal Flask Series-307,309,3948489.95
+Home & Kitchen,3,PROD-00238,Pigeon Electric Kettle Series-302,296,3595654.92
+Home & Kitchen,4,PROD-00529,Milton Bed Sheet Set Series-151,302,3496698.24
+Home & Kitchen,5,PROD-00542,Prestige Bed Sheet Set Series-991,291,3395578.25
+Home & Kitchen,6,PROD-00307,Bajaj Induction Cooktop Series-304,324,3259700.06
+Home & Kitchen,7,PROD-00320,Kent Induction Cooktop Series-496,305,3216171.82
+Home & Kitchen,8,PROD-00231,Prestige Mixer Grinder Series-693,315,3157261.24
+Home & Kitchen,9,PROD-00225,Prestige Steam Iron Series-113,274,3031292.94
+Home & Kitchen,10,PROD-00406,Butterfly Water Purifier Series-259,303,2952899.03
+Sports & Fitness,1,PROD-00540,Reebok Cricket Bat Series-200,340,3023680.09
+Sports & Fitness,2,PROD-00188,Cosco Yoga Mat Series-795,330,2878180.4
+Sports & Fitness,3,PROD-00066,Boldfit Protein Shaker Series-572,306,2701164.77
+Sports & Fitness,4,PROD-00196,Yonex Skipping Rope Series-315,295,2559167.87
+Sports & Fitness,5,PROD-00402,Cosco Protein Shaker Series-894,285,2433562.01
+Sports & Fitness,6,PROD-00508,Boldfit Yoga Mat Series-637,289,2417673.58
+Sports & Fitness,7,PROD-00032,Reebok Football Series-378,293,2309391.28
+Sports & Fitness,8,PROD-00128,SG Resistance Bands Series-479,281,2152509.13
+Sports & Fitness,9,PROD-00538,Reebok Badminton Racket Series-828,272,2143463.94
+Sports & Fitness,10,PROD-00363,Nivia Gym Bag Series-244,265,2112346.78
+Toys & Baby,1,PROD-00594,Pampers Building Blocks Series-929,334,2048284.4
+Toys & Baby,2,PROD-00562,Mee Mee Baby Diapers Pack Series-679,307,1922380.34
+Toys & Baby,3,PROD-00437,Mee Mee Educational Tablet Series-615,301,1882230.55
+Toys & Baby,4,PROD-00290,Barbie Educational Tablet Series-651,310,1823571.28
+Toys & Baby,5,PROD-00248,Lego Soft Plush Toy Series-587,312,1788356.14
+Toys & Baby,6,PROD-00013,Chicco Baby Diapers Pack Series-557,341,1733835.33
+Toys & Baby,7,PROD-00126,Himalaya Baby Educational Tablet Series-341,315,1728845.8
+Toys & Baby,8,PROD-00079,Barbie Baby Lotion Series-149,297,1724743.77
+Toys & Baby,9,PROD-00554,Hot Wheels Soft Plush Toy Series-113,307,1681113.72
+Toys & Baby,10,PROD-00526,Pampers Baby Diapers Pack Series-865,314,1630292.31
+Uncategorised,1,PROD-00443,Xiaomi Monitor Series-123,243,11588865.03
+Uncategorised,2,PROD-00293,Realme USB-C Charger Series-184,301,5969656.32
+Uncategorised,3,PROD-00284,Realme Bluetooth Speaker Series-664,304,3999013.58
+Uncategorised,4,PROD-00148,Butterfly Bed Sheet Set Series-695,288,3426291.1
+Uncategorised,5,PROD-00280,OnePlus Laptop Series-638,252,2614287.98
+Uncategorised,6,PROD-00514,Puma Polo T-Shirt Series-484,351,2491405.85
+Uncategorised,7,PROD-00147,Allen Solly Running Shoes Series-869,316,2366141.31
+Uncategorised,8,PROD-00011,Puma Sneakers Series-326,328,1843041.06
+Uncategorised,9,PROD-00334,Chicco Activity Gym Series-757,295,1721448.78
+Uncategorised,10,PROD-00509,Sony Bluetooth Speaker Series-542,324,886047.13
+Unknown Product,1,PROD-98166,UNKNOWN_PRODUCT,4,292429.96
+Unknown Product,2,PROD-92517,UNKNOWN_PRODUCT,5,245312.98
+Unknown Product,3,PROD-97845,UNKNOWN_PRODUCT,4,242253.91
+Unknown Product,4,PROD-96942,UNKNOWN_PRODUCT,4,240404.83
+Unknown Product,5,PROD-97333,UNKNOWN_PRODUCT,4,238266.8
+Unknown Product,6,PROD-90739,UNKNOWN_PRODUCT,4,227708.35
+Unknown Product,7,PROD-91337,UNKNOWN_PRODUCT,3,208176.63
+Unknown Product,8,PROD-90073,UNKNOWN_PRODUCT,4,199838.36
+Unknown Product,9,PROD-97649,UNKNOWN_PRODUCT,3,186783.3
+Unknown Product,10,PROD-92914,UNKNOWN_PRODUCT,4,185760.25

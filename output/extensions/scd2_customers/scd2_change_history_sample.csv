@@ -1,0 +1,13 @@
+customer_id,customer_name,email,city,customer_segment,registration_date,effective_start_date,effective_end_date,is_current,version_num
+CUST-000001,Arjun Mukherjee,arjun.mukherjee1@rediffmail.com,Mumbai,Regular,2021-03-14,2025-01-01,2026-01-01,False,1
+CUST-000001,Arjun Mukherjee,arjun.mukherjee1@rediffmail.com,Bengaluru,VIP,2021-03-14,2026-01-02,9999-12-31,True,2
+CUST-000002,Isha Banerjee,isha.banerjee2@outlook.com,Lucknow,Regular,2021-10-09,2025-01-01,2026-01-01,False,1
+CUST-000002,Isha Banerjee,isha.banerjee2@outlook.com,Pune,Prime,2021-10-09,2026-01-02,9999-12-31,True,2
+CUST-000003,Pari Patel,pari.patel3@hotmail.com,Nagpur,New,2021-04-12,2025-01-01,2026-01-01,False,1
+CUST-000003,Pari Patel,pari.patel3@hotmail.com,Hyderabad,VIP,2021-04-12,2026-01-02,9999-12-31,True,2
+CUST-000004,Vikram Nair,vikram.nair4@yahoo.in,Mumbai,Regular,2023-05-13,2025-01-01,2026-01-01,False,1
+CUST-000004,Vikram Nair,vikram.nair4@yahoo.in,Chennai,Prime,2023-05-13,2026-01-02,9999-12-31,True,2
+CUST-000005,Vikram Das,vikram.das5@rediffmail.com,Kochi,Regular,2021-05-14,2025-01-01,2026-01-01,False,1
+CUST-000005,Vikram Das,vikram.das5@rediffmail.com,Kolkata,VIP,2021-05-14,2026-01-02,9999-12-31,True,2
+CUST-NEW001,Raghav Menon,raghav.menon@gmail.com,Kochi,New,2026-01-02,2026-01-02,9999-12-31,True,1
+CUST-NEW002,Meenakshi Iyer,meenakshi.iyer@yahoo.in,Mumbai,Prime,2026-01-02,2026-01-02,9999-12-31,True,1

@@ -1,0 +1,51 @@
+{
+  "queries_executed": 11,
+  "top_10_products_sql_vs_df_match": true,
+  "top_10_customers_sql_vs_df_match": true,
+  "details": {
+    "01_total_sales_kpi": {
+      "row_count": 1,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\01_total_sales_kpi.csv"
+    },
+    "02_daily_revenue": {
+      "row_count": 365,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\02_daily_revenue.csv"
+    },
+    "03_monthly_revenue": {
+      "row_count": 12,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\03_monthly_revenue.csv"
+    },
+    "04_category_performance": {
+      "row_count": 10,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\04_category_performance.csv"
+    },
+    "05_channel_performance": {
+      "row_count": 2,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\05_channel_performance.csv"
+    },
+    "06_top_10_products_per_category": {
+      "row_count": 100,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\06_top_10_products_per_category.csv"
+    },
+    "07_top_10_customers_per_city": {
+      "row_count": 150,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\07_top_10_customers_per_city.csv"
+    },
+    "08_customer_lifetime_value_segments": {
+      "row_count": 5,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\08_customer_lifetime_value_segments.csv"
+    },
+    "09_payment_reconciliation": {
+      "row_count": 5,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\09_payment_reconciliation.csv"
+    },
+    "10_delivery_performance": {
+      "row_count": 7,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\10_delivery_performance.csv"
+    },
+    "11_data_quality_issues": {
+      "row_count": 26,
+      "output_csv": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\output\\sql_reports\\11_data_quality_issues.csv"
+    }
+  }
+}

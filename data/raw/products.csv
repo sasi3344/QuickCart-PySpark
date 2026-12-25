@@ -1,0 +1,601 @@
+product_id,product_name,category,brand,list_price,active_flag
+PROD-00001,Maybelline Hair Mask Series-654,Electronix,Maybelline,792.68,Y
+PROD-00002,HarperCollins Hardcover Notebook Series-729,Books & Stationery,HarperCollins,2186.42,Y
+PROD-00003,Lenovo Wireless Earbuds Series-381,Electronics,Lenovo,6350.7,Y
+PROD-00004,SG Skipping Rope Series-513,Sports & Fitness,SG,5311.51,Y
+PROD-00005,boAt Laptop Series-259,Electronics,boAt,21186.36,Y
+PROD-00006,Philips Air Fryer Series-778,Home & Kitchen,Philips,2002.1,Y
+PROD-00007,Realme Smartphone Series-500,Electronics,Realme,-43698.19,Y
+PROD-00008,SG Resistance Bands Series-901,Sports & Fitness,SG,680.56,Y
+PROD-00009,Samsung Bluetooth Speaker Series-112,Electronics,Samsung,53641.92,Y
+PROD-00010,Dabur Almonds 500g Series-669,Grocery & Essentials,Dabur,137.53,Y
+PROD-00011,Puma Sneakers Series-326,MISC_UNKNOWN,Puma,6196.2,Y
+PROD-00012,Lenovo Power Bank Series-833,Electronics,Lenovo,38807.21,Y
+PROD-00013,Chicco Baby Diapers Pack Series-557,Toys & Baby,Chicco,5626.66,Y
+PROD-00014,Xiaomi Mechanical Keyboard Series-514,Electronics,Xiaomi,24582.04,Y
+PROD-00015,HP Tablet Series-336,Electronics,HP,32617.73,Y
+PROD-00016,Zara Sneakers Series-247,Fashion,Zara,5956.19,Y
+PROD-00017,Samsung Power Bank Series-731,Electronics,Samsung,74779.86,N
+PROD-00018,Boldfit Football Series-511,Sports & Fitness,Boldfit,3236.32,Y
+PROD-00019,Xiaomi Mechanical Keyboard Series-299,Electronics,Xiaomi,23330.14,Y
+PROD-00020,Nescafe Whole Wheat Atta 10kg Series-385,Grocery & Essentials,Nescafe,1195.92,Y
+PROD-00021,HRX Formal Shirt Series-545,Fashion,HRX,2139.85,Y
+PROD-00022,Adidas Dumbbell Set Series-271,Sports & Fitness,Adidas,2556.26,Y
+PROD-00023,Lenovo Monitor Series-437,Electronics,Lenovo,45320.43,Y
+PROD-00024,Samsung Power Bank Series-876,Electronics,Samsung,13762.78,Y
+PROD-00025,Cultsport Cycling Helmet Series-601,Sports & Fitness,Cultsport,2529.8,Y
+PROD-00026,Realme Laptop Series-981,Electronics,Realme,62525.84,Y
+PROD-00027,Milton Pressure Cooker Series-491,Home & Kitchen,Milton,8819.22,Y
+PROD-00028,Moleskine Bestseller Novel Series-899,Books & Stationery,Moleskine,1535.4,Y
+PROD-00029,Hot Wheels Die-Cast Car Pack Series-370,Toys & Baby,Hot Wheels,5625.24,Y
+PROD-00030,HP Tablet Series-152,Electronics,HP,50115.44,Y
+PROD-00031,Camlin Gel Pen Pack Series-800,Books & Stationery,Camlin,1951.88,Y
+PROD-00032,Reebok Football Series-378,Sports & Fitness,Reebok,8625.97,Y
+PROD-00033,Barbie Building Blocks Series-530,Toys & Baby,Barbie,3526.08,Y
+PROD-00034,Adidas Skipping Rope Series-891,Sports & Fitness,Adidas,5166.01,Y
+PROD-00035,HP Power Bank Series-996,Electronics,HP,25100.42,Y
+PROD-00036,Skillmatics Baby Diapers Pack Series-538,Toys & Baby,Skillmatics,5943.8,Y
+PROD-00037,Sony Smartphone Series-868,Electronics,Sony,62558.9,Y
+PROD-00038,Xiaomi Monitor Series-890,Electronics,Xiaomi,12509.58,Y
+PROD-00039,Puma Sneakers Series-983,Fashion,Puma,8794.03,N
+PROD-00040,Hawkins Bed Sheet Set Series-607,Home & Kitchen,Hawkins,6229.75,Y
+PROD-00041,HP Monitor Series-337,Electronics,HP,53624.57,Y
+PROD-00042,Realme Power Bank Series-650,Electronics,Realme,31623.79,Y
+PROD-00043,Classmate Bestseller Novel Series-974,Books & Stationery,Classmate,1124.04,Y
+PROD-00044,Nescafe Filter Coffee Series-506,Grocery & Essentials,Nescafe,1763.74,Y
+PROD-00045,Pigeon Electric Kettle Series-539,Home & Kitchen,Pigeon,11497.87,Y
+PROD-00046,Adidas Badminton Racket Series-488,Sports & Fitness,Adidas,5720.68,Y
+PROD-00047,Lego Puzzle Set Series-217,Toys & Baby,Lego,4519.77,Y
+PROD-00048,boAt Laptop Series-436,Electronics,boAt,4633.64,Y
+PROD-00049,Apple Mechanical Keyboard Series-834,Electronics,Apple,26631.43,Y
+PROD-00050,Hot Wheels Soft Plush Toy Series-663,Toys & Baby,Hot Wheels,3310.65,Y
+PROD-00051,Maybelline Hair Mask Series-473,Beauty & Personal Care,Maybelline,2485.54,Y
+PROD-00052,Samsung Laptop Series-119,Electronics,Samsung,14205.44,Y
+PROD-00053,Lenovo Wireless Earbuds Series-102,Electronics,Lenovo,65747.92,Y
+PROD-00054,Mee Mee Building Blocks Series-319,Toys & Baby,Mee Mee,3725.48,N
+PROD-00055,Borosil Induction Cooktop Series-660,Home & Kitchen,Borosil,7163.26,Y
+PROD-00056,Classmate Finance Guide Series-858,Books & Stationery,Classmate,1790.5,Y
+PROD-00057,Aashirvaad Whole Wheat Atta 10kg Series-174,Grocery & Essentials,Aashirvaad,1037.2,Y
+PROD-00058,Allen Solly Chinos Series-302,Fashion,Allen Solly,1822.37,Y
+PROD-00059,Classmate Bestseller Novel Series-290,Books & Stationery,Classmate,2435.08,Y
+PROD-00060,Samsung Smartphone Series-424,Electronics,Samsung,3368.85,Y
+PROD-00061,Adidas Resistance Bands Series-844,Sports & Fitness,Adidas,5871.33,Y
+PROD-00062,Pigeon Bed Sheet Set Series-586,Home & Kitchen,Pigeon,1859.35,Y
+PROD-00063,Camlin Exam Prep Book Series-289,Books & Stationery,Camlin,2489.91,Y
+PROD-00064,Hawkins Steam Iron Series-631,Home & Kitchen,Hawkins,7557.54,Y
+PROD-00065,Lenovo Bluetooth Speaker Series-922,Electronics,Lenovo,35806.47,Y
+PROD-00066,Boldfit Protein Shaker Series-572,Sports & Fitness,Boldfit,9711.09,Y
+PROD-00067,Penguin Sketch Pad Series-104,Books & Stationery,Penguin,1149.07,Y
+PROD-00068,Classmate Fountain Pen Series-146,Books & Stationery,Classmate,1221.78,Y
+PROD-00069,Prestige Bed Sheet Set Series-379,fashion ,Prestige,1701.59,Y
+PROD-00070,Allen Solly Saree Series-114,Fashion,Allen Solly,5974.65,Y
+PROD-00071,Xiaomi USB-C Charger Series-729,Electronics,Xiaomi,48273.4,Y
+PROD-00072,Noise Mechanical Keyboard Series-834,Electronics,Noise,64095.61,Y
+PROD-00073,Himalaya Baby Baby Diapers Pack Series-329,Toys & Baby,Himalaya Baby,4690.83,N
+PROD-00074,Saffola Spice Combo Series-406,Grocery & Essentials,Saffola,1251.97,Y
+PROD-00075,Maybelline Beard Oil Series-461,Beauty & Personal Care,Maybelline,436.8,Y
+PROD-00076,Lakme Sunscreen SPF 50 Series-760,Beauty & Personal Care,Lakme,410.31,Y
+PROD-00077,boAt Laptop Series-130,Electronics,boAt,62222.98,Y
+PROD-00078,Prestige Air Fryer Series-598,Home & Kitchen,Prestige,3373.91,Y
+PROD-00079,Barbie Baby Lotion Series-149,Toys & Baby,Barbie,6374.71,Y
+PROD-00080,Philips Dinner Set Series-973,Home & Kitchen,Philips,10003.58,Y
+PROD-00081,Lakme Kajal Series-388,Beauty & Personal Care,Lakme,1469.11,Y
+PROD-00082,Van Heusen Saree Series-209,Fashion,Van Heusen,1205.98,Y
+PROD-00083,Apple Wireless Earbuds Series-319,Electronics,Apple,3237.42,Y
+PROD-00084,Sony Monitor Series-531,Electronics,Sony,21939.0,Y
+PROD-00085,OnePlus Monitor Series-783,Electronics,OnePlus,51197.69,Y
+PROD-00086,Lakme Beard Oil Series-172,Beauty & Personal Care,Lakme,1676.78,Y
+PROD-00087,Pampers Baby Diapers Pack Series-820,Toys & Baby,Pampers,743.73,Y
+PROD-00088,W Running Shoes Series-549,Fashion,W,4823.24,Y
+PROD-00089,Classmate Gel Pen Pack Series-131,Books & Stationery,Classmate,439.53,Y
+PROD-00090,Samsung Bluetooth Speaker Series-981,Electronics,Samsung,36851.75,Y
+PROD-00091,Hawkins Electric Kettle Series-447,Home & Kitchen,Hawkins,9598.62,N
+PROD-00092,Aashirvaad Cow Ghee 1L Series-480,Grocery & Essentials,Aashirvaad,1599.71,Y
+PROD-00093,Lenovo Power Bank Series-283,Electronics,Lenovo,25319.65,Y
+PROD-00094,Noise Monitor Series-284,Electronics,Noise,16800.43,Y
+PROD-00095,Realme Laptop Series-716,Electronics,Realme,52857.23,Y
+PROD-00096,Apple Tablet Series-862,Electronics,Apple,3339.94,Y
+PROD-00097,Parker Exam Prep Book Series-191,Books & Stationery,Parker,1819.97,Y
+PROD-00098,HP Mechanical Keyboard Series-710,Electronics,HP,70437.36,Y
+PROD-00099,Realme Monitor Series-207,Electronics,Realme,48472.44,Y
+PROD-00100,SG Gym Bag Series-581,Sports & Fitness,SG,1334.87,Y
+PROD-00101,Lenovo Smartwatch Series-961,Electronics,Lenovo,34240.29,Y
+PROD-00102,W Denim Jacket Series-615,Fashion,W,7274.87,Y
+PROD-00103,HP Monitor Series-721,Electronics,HP,20346.98,Y
+PROD-00104,Classmate Finance Guide Series-653,Books & Stationery,Classmate,1039.92,Y
+PROD-00105,Fisher-Price Activity Gym Series-398,Toys & Baby,Fisher-Price,1990.34,Y
+PROD-00106,Pampers Baby Diapers Pack Series-194,Toys & Baby,Pampers,5134.7,Y
+PROD-00107,OnePlus Bluetooth Speaker Series-224,Electronics,OnePlus,19382.7,Y
+PROD-00108,OnePlus Power Bank Series-724,Electronics,OnePlus,49562.1,Y
+PROD-00109,Camlin Data Engineering Handbook Series-497,Books & Stationery,Camlin,1598.32,Y
+PROD-00110,Jaico Bestseller Novel Series-819,Books & Stationery,Jaico,354.5,Y
+PROD-00111,Lenovo Smartwatch Series-168,Electronics,Lenovo,33311.24,Y
+PROD-00112,The Derma Co Hair Mask Series-917,Beauty & Personal Care,The Derma Co,2136.78,Y
+PROD-00113,Allen Solly Cotton Kurta Series-733,Fashion,Allen Solly,3023.09,Y
+PROD-00114,Apple Smartwatch Series-784,Electronics,Apple,11751.72,Y
+PROD-00115,Biba Denim Jacket Series-664,Fashion,Biba,5478.89,Y
+PROD-00116,Scholastic Finance Guide Series-604,Books & Stationery,Scholastic,2386.0,Y
+PROD-00117,Rupa Gel Pen Pack Series-169,Books & Stationery,Rupa,2081.42,Y
+PROD-00118,Lenovo Power Bank Series-415,Electronics,Lenovo,13229.13,N
+PROD-00119,Sony Smartwatch Series-338,Electronics,Sony,72292.4,Y
+PROD-00120,Lenovo Smartphone Series-283,Electronics,Lenovo,17436.14,Y
+PROD-00121,boAt Tablet Series-154,Electronics,boAt,42591.08,Y
+PROD-00122,Sony Bluetooth Speaker Series-915,Electronics,Sony,42043.79,Y
+PROD-00123,Apple Laptop Series-456,Electronics,Apple,38582.85,Y
+PROD-00124,Jaico Gel Pen Pack Series-622,Books & Stationery,Jaico,1904.15,Y
+PROD-00125,Parker Art Marker Set Series-841,Books & Stationery,Parker,1718.89,Y
+PROD-00126,Himalaya Baby Educational Tablet Series-341,Toys & Baby,Himalaya Baby,6101.79,Y
+PROD-00127,Cultsport Gym Bag Series-292,Sports & Fitness,Cultsport,6384.99,Y
+PROD-00128,SG Resistance Bands Series-479,Sports & Fitness,SG,8383.51,Y
+PROD-00129,Reebok Cricket Bat Series-533,Sports & Fitness,Reebok,7990.59,Y
+PROD-00130,MDH Spice Combo Series-280,Home_Kitchen,MDH,1123.36,Y
+PROD-00131,Apple Power Bank Series-859,Electronics,Apple,8783.04,Y
+PROD-00132,Xiaomi Tablet Series-110,Electronics,Xiaomi,46257.72,Y
+PROD-00133,Kent Thermal Flask Series-747,Home & Kitchen,Kent,4797.06,Y
+PROD-00134,Organic India Honey 500g Series-136,Grocery & Essentials,Organic India,944.24,Y
+PROD-00135,boAt Smartphone Series-771,Electronics,boAt,50317.32,Y
+PROD-00136,Minimalist Face Wash Series-510,Beauty & Personal Care,Minimalist,1115.04,Y
+PROD-00137,Rupa Exam Prep Book Series-761,Books & Stationery,Rupa,526.03,Y
+PROD-00138,Xiaomi Wireless Earbuds Series-351,Electronics,Xiaomi,71456.35,Y
+PROD-00139,HP Smartwatch Series-631,Electronics,HP,13617.51,Y
+PROD-00140,Mee Mee Activity Gym Series-682,Toys & Baby,Mee Mee,2117.93,N
+PROD-00141,Lenovo Smartwatch Series-263,Electronics,Lenovo,57482.32,N
+PROD-00142,Sony Mechanical Keyboard Series-631,Electronics,Sony,37686.5,Y
+PROD-00143,MDH Spice Combo Series-364,Grocery & Essentials,MDH,961.14,Y
+PROD-00144,Fisher-Price Puzzle Set Series-271,Toys & Baby,Fisher-Price,3644.1,Y
+PROD-00145,Apple Power Bank Series-926,Electronics,Apple,34602.64,N
+PROD-00146,Realme Smartwatch Series-228,Electronics,Realme,71255.27,Y
+PROD-00147,Allen Solly Running Shoes Series-869,N/A,Allen Solly,8163.86,Y
+PROD-00148,Butterfly Bed Sheet Set Series-695,INVALID_CAT,Butterfly,13333.07,Y
+PROD-00149,Nivia Badminton Racket Series-259,Sports & Fitness,Nivia,4501.76,Y
+PROD-00150,Lego Building Blocks Series-320,Toys & Baby,Lego,5177.01,Y
+PROD-00151,Cultsport Badminton Racket Series-878,Sports & Fitness,Cultsport,4886.1,Y
+PROD-00152,Samsung Mechanical Keyboard Series-353,Electronics,Samsung,19541.76,Y
+PROD-00153,Cultsport Cricket Bat Series-636,Sports & Fitness,Cultsport,4586.4,Y
+PROD-00154,L'Oreal Moisturiser Series-618,Beauty & Personal Care,L'Oreal,1706.91,Y
+PROD-00155,Philips Thermal Flask Series-753,Home & Kitchen,Philips,1274.49,Y
+PROD-00156,Amul Green Tea Pack Series-937,Grocery & Essentials,Amul,516.68,Y
+PROD-00157,Puma Denim Jacket Series-621,Fashion,Puma,6244.06,Y
+PROD-00158,Lakme Perfume Series-642,Beauty & Personal Care,Lakme,1494.4,Y
+PROD-00159,Vector X Cricket Bat Series-967,Sports & Fitness,Vector X,7119.05,Y
+PROD-00160,HP Bluetooth Speaker Series-681,Electronics,HP,69610.7,Y
+PROD-00161,Forest Essentials Vitamin C Serum Series-777,Beauty & Personal Care,Forest Essentials,2909.14,Y
+PROD-00162,Realme Smartphone Series-973,Electronics,Realme,13505.32,Y
+PROD-00163,Noise Monitor Series-913,Electronics,Noise,52089.19,Y
+PROD-00164,Nike Sneakers Series-676,Fashion,Nike,4372.65,Y
+PROD-00165,Fisher-Price Baby Diapers Pack Series-696,Toys & Baby,Fisher-Price,2607.5,Y
+PROD-00166,boAt Mechanical Keyboard Series-189,Electronics,boAt,23090.12,Y
+PROD-00167,Rupa Planner 2025 Series-158,Books & Stationery,Rupa,1505.22,Y
+PROD-00168,Sony Laptop Series-753,Electronics,Sony,9275.17,Y
+PROD-00169,Noise Monitor Series-519,Electronics,Noise,14828.23,Y
+PROD-00170,Fabindia Sneakers Series-261,Fashion,Fabindia,7349.34,Y
+PROD-00171,Lenovo Power Bank Series-939,Electronics,Lenovo,69896.36,Y
+PROD-00172,Classmate Finance Guide Series-626,Books & Stationery,Classmate,1639.93,Y
+PROD-00173,Kent Air Fryer Series-784,Home & Kitchen,Kent,4881.07,Y
+PROD-00174,Fortune Oats 1kg Series-321,Grocery & Essentials,Fortune,1718.98,N
+PROD-00175,Cosco Dumbbell Set Series-977,Sports & Fitness,Cosco,3986.73,Y
+PROD-00176,Nike Saree Series-691,Fashion,Nike,3182.76,Y
+PROD-00177,Puma Running Shoes Series-149,Fashion,Puma,7576.74,Y
+PROD-00178,Samsung Bluetooth Speaker Series-762,Electronics,Samsung,48572.76,Y
+PROD-00179,Saffola Cow Ghee 1L Series-710,Grocery & Essentials,Saffola,593.07,Y
+PROD-00180,Moleskine Bestseller Novel Series-810,Books & Stationery,Moleskine,392.08,Y
+PROD-00181,Nivea Hair Mask Series-388,Beauty & Personal Care,Nivea,2337.07,Y
+PROD-00182,Sony Monitor Series-537,Electronics,Sony,30382.18,Y
+PROD-00183,Britannia Cow Ghee 1L Series-333,Grocery & Essentials,Britannia,1187.25,Y
+PROD-00184,Fortune Cow Ghee 1L Series-101,Grocery & Essentials,Fortune,1610.95,Y
+PROD-00185,HP Wireless Earbuds Series-606,Electronics,HP,64229.87,Y
+PROD-00186,Biba Cotton Kurta Series-711,Fashion,Biba,4525.65,Y
+PROD-00187,Solimo Thermal Flask Series-160,Home & Kitchen,Solimo,904.15,Y
+PROD-00188,Cosco Yoga Mat Series-795,Sports & Fitness,Cosco,9575.15,Y
+PROD-00189,Saffola Cow Ghee 1L Series-728,Grocery & Essentials,Saffola,1670.36,Y
+PROD-00190,Borosil Dinner Set Series-419,Home & Kitchen,Borosil,5698.4,Y
+PROD-00191,Reebok Football Series-137,Sports & Fitness,Reebok,732.52,Y
+PROD-00192,Penguin Finance Guide Series-102,Books & Stationery,Penguin,1392.08,Y
+PROD-00193,Noise Laptop Series-456,Electronics,Noise,13798.65,Y
+PROD-00194,Samsung Monitor Series-766,Electronics,Samsung,40169.22,Y
+PROD-00195,Kent Electric Kettle Series-847,Home & Kitchen,Kent,8746.91,Y
+PROD-00196,Yonex Skipping Rope Series-315,Sports & Fitness,Yonex,9613.48,Y
+PROD-00197,Apple Mechanical Keyboard Series-299,Electronics,Apple,12126.72,Y
+PROD-00198,Parker Sketch Pad Series-232,Books & Stationery,Parker,564.32,Y
+PROD-00199,Xiaomi Tablet Series-440,Electronics,Xiaomi,14285.41,Y
+PROD-00200,Amul Almonds 500g Series-462,Grocery & Essentials,Amul,1532.17,Y
+PROD-00201,Nivia Dumbbell Set Series-142,Sports & Fitness,Nivia,1030.96,Y
+PROD-00202,OnePlus Wireless Earbuds Series-157,Electronics,OnePlus,12813.78,Y
+PROD-00203,Classmate Exam Prep Book Series-206,Books & Stationery,Classmate,631.44,Y
+PROD-00204,Cello Data Engineering Handbook Series-263,Books & Stationery,Cello,538.46,Y
+PROD-00205,Sony Smartphone Series-498,Electronics,Sony,38549.01,Y
+PROD-00206,HP Smartwatch Series-396,Electronics,HP,16176.97,Y
+PROD-00207,Jaico Data Engineering Handbook Series-967,Books & Stationery,Jaico,1714.93,Y
+PROD-00208,Funskool Educational Tablet Series-692,Toys & Baby,Funskool,1109.37,N
+PROD-00209,Bajaj Air Fryer Series-282,Home & Kitchen,Bajaj,8203.0,N
+PROD-00210,HP Bluetooth Speaker Series-259,Electronics,HP,49082.65,Y
+PROD-00211,Apple Monitor Series-408,Electronics,Apple,57269.83,Y
+PROD-00212,Xiaomi Mechanical Keyboard Series-855,Electronics,Xiaomi,26461.24,Y
+PROD-00213,Forest Essentials Hair Mask Series-289,Beauty & Personal Care,Forest Essentials,497.88,Y
+PROD-00214,MDH Whole Wheat Atta 10kg Series-780,Grocery & Essentials,MDH,429.31,Y
+PROD-00215,Plum Face Wash Series-768,Beauty & Personal Care,Plum,1618.2,Y
+PROD-00216,Jaico Fountain Pen Series-171,Books & Stationery,Jaico,2030.09,Y
+PROD-00217,Apple Smartphone Series-598,Electronics,Apple,47168.62,Y
+PROD-00218,Puma Chinos Series-791,Fashion,Puma,4371.89,Y
+PROD-00219,Lenovo Power Bank Series-453,Electronics,Lenovo,23114.83,Y
+PROD-00220,Reebok Resistance Bands Series-592,Sports & Fitness,Reebok,6552.9,Y
+PROD-00221,MDH Spice Combo Series-904,Grocery & Essentials,MDH,330.61,Y
+PROD-00222,Scholastic Bestseller Novel Series-788,Books & Stationery,Scholastic,1610.5,Y
+PROD-00223,Apple USB-C Charger Series-868,Electronics,Apple,69094.49,Y
+PROD-00224,Penguin Fountain Pen Series-813,Books & Stationery,Penguin,2141.19,Y
+PROD-00225,Prestige Steam Iron Series-113,Home & Kitchen,Prestige,12051.26,Y
+PROD-00226,Samsung Wireless Earbuds Series-729,Electronics,Samsung,51229.96,Y
+PROD-00227,Jaico Fountain Pen Series-966,Books & Stationery,Jaico,1580.35,Y
+PROD-00228,boAt Smartphone Series-356,Electronics,boAt,68836.93,Y
+PROD-00229,Adidas Gym Bag Series-577,Sports & Fitness,Adidas,505.04,Y
+PROD-00230,Hawkins Mixer Grinder Series-244,Home & Kitchen,Hawkins,4645.06,Y
+PROD-00231,Prestige Mixer Grinder Series-693,Home & Kitchen,Prestige,10928.79,Y
+PROD-00232,Milton Thermal Flask Series-894,Home & Kitchen,Milton,9813.81,Y
+PROD-00233,Mee Mee Puzzle Set Series-263,Toys & Baby,Mee Mee,6146.86,Y
+PROD-00234,Minimalist Matte Lipstick Series-384,Beauty & Personal Care,Minimalist,2167.65,Y
+PROD-00235,Samsung USB-C Charger Series-133,Electronics,Samsung,49017.04,Y
+PROD-00236,Lego Baby Diapers Pack Series-937,Toys & Baby,Lego,4931.16,Y
+PROD-00237,Sony Power Bank Series-362,Electronics,Sony,11750.99,Y
+PROD-00238,Pigeon Electric Kettle Series-302,Home & Kitchen,Pigeon,13378.83,Y
+PROD-00239,Jaico Fountain Pen Series-765,Books & Stationery,Jaico,1085.94,Y
+PROD-00240,OnePlus Power Bank Series-493,Electronics,OnePlus,25848.13,Y
+PROD-00241,Xiaomi Smartphone Series-112,Electronics,Xiaomi,67321.22,Y
+PROD-00242,Parker Art Marker Set Series-347,Books & Stationery,Parker,1001.12,Y
+PROD-00243,Samsung USB-C Charger Series-140,Electronics,Samsung,63186.84,Y
+PROD-00244,Philips Thermal Flask Series-590,Home & Kitchen,Philips,8188.81,Y
+PROD-00245,Realme Wireless Earbuds Series-982,Electronics,Realme,63701.62,N
+PROD-00246,Samsung Smartphone Series-298,Electronics,Samsung,33027.03,N
+PROD-00247,Nivia Resistance Bands Series-960,Sports & Fitness,Nivia,7125.67,Y
+PROD-00248,Lego Soft Plush Toy Series-587,Toys & Baby,Lego,6384.62,Y
+PROD-00249,Lakme Sunscreen SPF 50 Series-735,Beauty & Personal Care,Lakme,922.89,Y
+PROD-00250,Puma Hoodie Series-374,Fashion,Puma,8512.09,Y
+PROD-00251,Apple Laptop Series-639,Electronics,Apple,16588.16,Y
+PROD-00252,Allen Solly Chinos Series-569,Fashion,Allen Solly,2208.77,Y
+PROD-00253,Nivia Yoga Mat Series-370,Sports & Fitness,Nivia,6781.87,Y
+PROD-00254,Cultsport Dumbbell Set Series-166,Sports & Fitness,Cultsport,5202.43,Y
+PROD-00255,Samsung Laptop Series-195,Electronics,Samsung,1208.05,Y
+PROD-00256,Noise Smartwatch Series-813,Electronics,Noise,39921.83,Y
+PROD-00257,Forest Essentials Matte Lipstick Series-698,Beauty & Personal Care,Forest Essentials,1467.52,Y
+PROD-00258,Camlin Data Engineering Handbook Series-865,Books & Stationery,Camlin,1765.5,Y
+PROD-00259,Nivea Face Wash Series-323,Beauty & Personal Care,Nivea,1253.64,Y
+PROD-00260,Prestige Electric Kettle Series-270,Home & Kitchen,Prestige,9259.56,Y
+PROD-00261,Nescafe Almonds 500g Series-866,Grocery & Essentials,Nescafe,1655.31,Y
+PROD-00262,Xiaomi Tablet Series-982,Electronics,Xiaomi,35561.92,Y
+PROD-00263,Biotique Matte Lipstick Series-916,Beauty & Personal Care,Biotique,-2658.49,N
+PROD-00264,Samsung Smartwatch Series-228,Electronics,Samsung,47358.45,Y
+PROD-00265,Xiaomi Tablet Series-580,Electronics,Xiaomi,7984.31,Y
+PROD-00266,Xiaomi Laptop Series-688,Electronics,Xiaomi,26040.22,Y
+PROD-00267,Lakme Sunscreen SPF 50 Series-890,Beauty & Personal Care,Lakme,1561.43,Y
+PROD-00268,Himalaya Baby Activity Gym Series-729,Toys & Baby,Himalaya Baby,2278.01,Y
+PROD-00269,Lenovo Wireless Earbuds Series-746,Electronics,Lenovo,26236.56,Y
+PROD-00270,Prestige Pressure Cooker Series-145,Home & Kitchen,Prestige,14854.49,Y
+PROD-00271,Cello Hardcover Notebook Series-369,Books & Stationery,Cello,2079.06,Y
+PROD-00272,HarperCollins Planner 2025 Series-818,Books & Stationery,HarperCollins,2491.26,Y
+PROD-00273,Fabindia Running Shoes Series-539,Fashion,Fabindia,6646.53,Y
+PROD-00274,Decathlon Dumbbell Set Series-826,Sports & Fitness,Decathlon,3694.02,Y
+PROD-00275,Xiaomi Mechanical Keyboard Series-834,Electronics,Xiaomi,31093.54,Y
+PROD-00276,Adidas Gym Bag Series-747,Sports & Fitness,Adidas,308.29,Y
+PROD-00277,Tata Whole Wheat Atta 10kg Series-519,Grocery & Essentials,Tata,663.08,Y
+PROD-00278,Mamaearth Kajal Series-287,Beauty & Personal Care,Mamaearth,2201.07,Y
+PROD-00279,Noise Monitor Series-358,Electronics,Noise,31645.94,Y
+PROD-00280,OnePlus Laptop Series-638,Beauty&Care,OnePlus,11346.26,Y
+PROD-00281,Noise Bluetooth Speaker Series-720,Electronics,Noise,42419.03,Y
+PROD-00282,OnePlus Bluetooth Speaker Series-910,Electronics,OnePlus,35035.08,Y
+PROD-00283,Parker Finance Guide Series-513,Books & Stationery,Parker,2477.05,N
+PROD-00284,Realme Bluetooth Speaker Series-664,UNKNOWN,Realme,14366.32,Y
+PROD-00285,boAt Smartphone Series-369,Electronics,boAt,9874.98,Y
+PROD-00286,Amul Basmati Rice 5kg Series-570,Grocery & Essentials,Amul,901.45,Y
+PROD-00287,Sony Tablet Series-622,Electronics,Sony,61633.25,Y
+PROD-00288,Nike Running Shoes Series-197,Fashion,Nike,6308.66,Y
+PROD-00289,Realme Tablet Series-366,Electronics,Realme,13607.83,Y
+PROD-00290,Barbie Educational Tablet Series-651,Toys & Baby,Barbie,6491.52,Y
+PROD-00291,Funskool Baby Lotion Series-610,Toys & Baby,Funskool,2483.77,Y
+PROD-00292,Puma Sneakers Series-810,Fashion,Puma,2171.81,Y
+PROD-00293,Realme USB-C Charger Series-184,Grocery!,Realme,21752.08,Y
+PROD-00294,Organic India Green Tea Pack Series-184,Grocery & Essentials,Organic India,938.72,Y
+PROD-00295,Vector X Cricket Bat Series-868,Sports & Fitness,Vector X,3235.7,Y
+PROD-00296,Sony Bluetooth Speaker Series-552,Electronics,Sony,12341.19,Y
+PROD-00297,Borosil Mixer Grinder Series-994,Home & Kitchen,Borosil,1708.27,Y
+PROD-00298,Xiaomi Smartwatch Series-984,Electronics,Xiaomi,24602.7,Y
+PROD-00299,Sony Wireless Earbuds Series-412,Electronics,Sony,31925.13,Y
+PROD-00300,Solimo Dinner Set Series-961,Home & Kitchen,Solimo,1172.16,Y
+PROD-00301,Biba Sneakers Series-486,Fashion,Biba,6475.98,Y
+PROD-00302,Butterfly Bed Sheet Set Series-590,Home & Kitchen,Butterfly,3875.17,Y
+PROD-00303,Puma Hoodie Series-736,Fashion,Puma,8784.55,Y
+PROD-00304,Realme Monitor Series-303,Electronics,Realme,4639.82,Y
+PROD-00305,Realme Laptop Series-125,Electronics,Realme,56019.09,Y
+PROD-00306,Xiaomi Laptop Series-790,Electronics,Xiaomi,14676.98,Y
+PROD-00307,Bajaj Induction Cooktop Series-304,Home & Kitchen,Bajaj,10991.89,Y
+PROD-00308,Samsung Bluetooth Speaker Series-591,Electronics,Samsung,73441.87,Y
+PROD-00309,The Derma Co Moisturiser Series-538,Beauty & Personal Care,The Derma Co,1802.64,Y
+PROD-00310,Cultsport Badminton Racket Series-598,Sports & Fitness,Cultsport,4414.56,Y
+PROD-00311,Jaico Fountain Pen Series-792,Books & Stationery,Jaico,1773.74,Y
+PROD-00312,Fisher-Price Puzzle Set Series-732,Toys & Baby,Fisher-Price,4750.76,Y
+PROD-00313,Nike Chinos Series-894,Fashion,Nike,1868.56,Y
+PROD-00314,Mee Mee Activity Gym Series-153,Toys & Baby,Mee Mee,1146.63,Y
+PROD-00315,Cello Hardcover Notebook Series-494,Books & Stationery,Cello,2366.9,Y
+PROD-00316,Samsung Laptop Series-392,Electronics,Samsung,69846.61,Y
+PROD-00317,Levi's Formal Shirt Series-850,Fashion,Levi's,5553.9,Y
+PROD-00318,Sony Bluetooth Speaker Series-458,Electronics,Sony,27201.15,Y
+PROD-00319,Rupa Finance Guide Series-917,Books & Stationery,Rupa,1906.69,Y
+PROD-00320,Kent Induction Cooktop Series-496,Home & Kitchen,Kent,11864.88,Y
+PROD-00321,Lenovo Tablet Series-937,Electronics,Lenovo,66433.32,Y
+PROD-00322,Boldfit Football Series-553,Sports & Fitness,Boldfit,4559.51,Y
+PROD-00323,Camlin Finance Guide Series-387,Gadgets,Camlin,823.84,Y
+PROD-00324,MDH Cow Ghee 1L Series-563,Grocery & Essentials,MDH,1788.63,Y
+PROD-00325,Allen Solly Hoodie Series-160,Fashion,Allen Solly,7470.04,Y
+PROD-00326,Lenovo Smartwatch Series-536,Electronics,Lenovo,25709.58,Y
+PROD-00327,Decathlon Gym Bag Series-116,Sports & Fitness,Decathlon,4314.95,Y
+PROD-00328,Reebok Cricket Bat Series-292,Sports & Fitness,Reebok,1569.0,Y
+PROD-00329,Borosil Thermal Flask Series-709,Home & Kitchen,Borosil,7906.32,Y
+PROD-00330,Cosco Yoga Mat Series-537,Sports & Fitness,Cosco,5868.73,Y
+PROD-00331,Realme Bluetooth Speaker Series-985,Electronics,Realme,32397.88,Y
+PROD-00332,Pigeon Water Purifier Series-573,Home & Kitchen,Pigeon,6964.8,Y
+PROD-00333,Samsung Tablet Series-413,Electronics,Samsung,30389.82,Y
+PROD-00334,Chicco Activity Gym Series-757,Electronix,Chicco,6407.44,Y
+PROD-00335,Van Heusen Polo T-Shirt Series-988,Fashion,Van Heusen,6729.43,Y
+PROD-00336,Realme Power Bank Series-453,Electronics,Realme,71642.84,Y
+PROD-00337,Sony Wireless Earbuds Series-828,Electronics,Sony,16040.74,Y
+PROD-00338,Fisher-Price Baby Lotion Series-535,Toys & Baby,Fisher-Price,5296.21,Y
+PROD-00339,Chicco Board Game Series-160,Toys & Baby,Chicco,4709.62,Y
+PROD-00340,Reebok Dumbbell Set Series-941,Sports & Fitness,Reebok,6176.51,Y
+PROD-00341,Bajaj Thermal Flask Series-307,Home & Kitchen,Bajaj,14205.33,Y
+PROD-00342,Organic India Cold Pressed Oil 1L Series-723,Grocery & Essentials,Organic India,323.88,Y
+PROD-00343,Dabur Cold Pressed Oil 1L Series-136,Grocery & Essentials,Dabur,382.29,Y
+PROD-00344,Samsung Smartphone Series-592,Electronics,Samsung,33745.23,Y
+PROD-00345,OnePlus Tablet Series-476,Electronics,OnePlus,28613.3,Y
+PROD-00346,Van Heusen Formal Shirt Series-881,Fashion,Van Heusen,8116.52,Y
+PROD-00347,Nike Saree Series-500,Fashion,Nike,8368.84,Y
+PROD-00348,Borosil Bed Sheet Set Series-510,Home & Kitchen,Borosil,7743.73,Y
+PROD-00349,Noise Laptop Series-696,Electronics,Noise,71138.46,Y
+PROD-00350,Nivea Perfume Series-182,Beauty & Personal Care,Nivea,1216.1,Y
+PROD-00351,Nivia Cycling Helmet Series-346,Sports & Fitness,Nivia,3095.86,Y
+PROD-00352,Scholastic Exam Prep Book Series-696,Books & Stationery,Scholastic,154.53,N
+PROD-00353,W Hoodie Series-104,Fashion,W,5754.56,N
+PROD-00354,Lenovo Bluetooth Speaker Series-917,Electronics,Lenovo,6219.83,Y
+PROD-00355,Lenovo Laptop Series-629,Electronics,Lenovo,3073.36,Y
+PROD-00356,Maybelline Matte Lipstick Series-878,Beauty & Personal Care,Maybelline,917.16,Y
+PROD-00357,Lenovo Monitor Series-834,Electronics,Lenovo,73623.41,N
+PROD-00358,Classmate Planner 2025 Series-897,Books & Stationery,Classmate,2161.49,Y
+PROD-00359,Philips Dinner Set Series-425,Home & Kitchen,Philips,7086.67,Y
+PROD-00360,Nivea Kajal Series-627,Beauty & Personal Care,Nivea,947.57,Y
+PROD-00361,Biba Running Shoes Series-772,Fashion,Biba,4994.43,N
+PROD-00362,Apple Smartphone Series-816,Electronics,Apple,56020.03,Y
+PROD-00363,Nivia Gym Bag Series-244,Sports & Fitness,Nivia,8754.14,Y
+PROD-00364,Bajaj Thermal Flask Series-152,Home & Kitchen,Bajaj,8730.02,Y
+PROD-00365,Van Heusen Cotton Kurta Series-313,Fashion,Van Heusen,4542.06,N
+PROD-00366,Nivia Gym Bag Series-452,Sports & Fitness,Nivia,7418.15,Y
+PROD-00367,Apple Monitor Series-204,Electronics,Apple,43730.01,N
+PROD-00368,Britannia Green Tea Pack Series-105,Grocery & Essentials,Britannia,161.56,Y
+PROD-00369,Tata Cold Pressed Oil 1L Series-272,Grocery & Essentials,Tata,939.92,Y
+PROD-00370,Fisher-Price Baby Lotion Series-441,Toys & Baby,Fisher-Price,1269.32,Y
+PROD-00371,Vector X Yoga Mat Series-955,Sports & Fitness,Vector X,969.53,Y
+PROD-00372,Samsung Mechanical Keyboard Series-100,Electronics,Samsung,3000.77,Y
+PROD-00373,Biotique Matte Lipstick Series-320,Beauty & Personal Care,Biotique,1371.23,Y
+PROD-00374,Maybelline Sunscreen SPF 50 Series-336,Beauty & Personal Care,Maybelline,1922.41,Y
+PROD-00375,Xiaomi Tablet Series-585,Electronics,Xiaomi,21751.23,Y
+PROD-00376,Adidas Gym Bag Series-959,Sports & Fitness,Adidas,1967.69,Y
+PROD-00377,Allen Solly Chinos Series-744,Fashion,Allen Solly,2813.44,Y
+PROD-00378,Maybelline Hair Mask Series-279,Beauty & Personal Care,Maybelline,847.73,Y
+PROD-00379,Xiaomi Tablet Series-547,Electronics,Xiaomi,65162.01,Y
+PROD-00380,Lenovo Laptop Series-982,Electronics,Lenovo,24561.02,Y
+PROD-00381,W Formal Shirt Series-346,Fashion,W,2626.47,Y
+PROD-00382,Realme Monitor Series-403,Electronics,Realme,21914.16,Y
+PROD-00383,Mee Mee Soft Plush Toy Series-534,Toys & Baby,Mee Mee,308.95,Y
+PROD-00384,Adidas Dumbbell Set Series-123,Sports & Fitness,Adidas,334.76,Y
+PROD-00385,Lenovo Tablet Series-108,Electronics,Lenovo,35646.57,Y
+PROD-00386,Fabindia Denim Jacket Series-519,Fashion,Fabindia,2225.66,Y
+PROD-00387,Pampers Die-Cast Car Pack Series-718,Toys & Baby,Pampers,4867.85,Y
+PROD-00388,Mamaearth Face Wash Series-764,Beauty & Personal Care,Mamaearth,914.37,Y
+PROD-00389,Hawkins Electric Kettle Series-768,Home & Kitchen,Hawkins,8076.96,Y
+PROD-00390,Butterfly Steam Iron Series-744,Home & Kitchen,Butterfly,2525.63,Y
+PROD-00391,Lenovo Tablet Series-876,Electronics,Lenovo,5894.52,Y
+PROD-00392,Puma Sneakers Series-413,Fashion,Puma,2354.58,Y
+PROD-00393,OnePlus Wireless Earbuds Series-580,Electronics,OnePlus,-57295.55,Y
+PROD-00394,Aashirvaad Filter Coffee Series-873,Grocery & Essentials,Aashirvaad,1786.96,Y
+PROD-00395,Realme Mechanical Keyboard Series-753,Electronics,Realme,52196.55,Y
+PROD-00396,Biba Sneakers Series-374,Fashion,Biba,8106.62,Y
+PROD-00397,Fisher-Price Baby Diapers Pack Series-810,Toys & Baby,Fisher-Price,5546.56,Y
+PROD-00398,HRX Chinos Series-979,Fashion,HRX,771.21,N
+PROD-00399,OnePlus Smartwatch Series-583,Electronics,OnePlus,59930.15,N
+PROD-00400,Levi's Polo T-Shirt Series-752,Fashion,Levi's,1140.6,Y
+PROD-00401,Xiaomi Monitor Series-213,Electronics,Xiaomi,64230.5,Y
+PROD-00402,Cosco Protein Shaker Series-894,Sports & Fitness,Cosco,9203.5,Y
+PROD-00403,MDH Cow Ghee 1L Series-342,Grocery & Essentials,MDH,-1028.15,Y
+PROD-00404,Realme Smartphone Series-600,Electronics,Realme,39029.44,Y
+PROD-00405,Nike Hoodie Series-282,Fashion,Nike,3286.9,Y
+PROD-00406,Butterfly Water Purifier Series-259,Home & Kitchen,Butterfly,10877.41,Y
+PROD-00407,Moleskine Sketch Pad Series-121,Books & Stationery,Moleskine,2027.49,Y
+PROD-00408,boAt Laptop Series-904,Electronics,boAt,944.23,Y
+PROD-00409,Maybelline Kajal Series-218,Beauty & Personal Care,Maybelline,2186.46,Y
+PROD-00410,Lego Building Blocks Series-888,Toys & Baby,Lego,1840.45,Y
+PROD-00411,HP Mechanical Keyboard Series-502,Electronics,HP,73793.6,Y
+PROD-00412,Adidas Yoga Mat Series-279,Sports & Fitness,Adidas,1543.41,Y
+PROD-00413,Tata Almonds 500g Series-635,Grocery & Essentials,Tata,1569.5,Y
+PROD-00414,Sony Smartwatch Series-485,Electronics,Sony,747.21,Y
+PROD-00415,Barbie Soft Plush Toy Series-346,Toys & Baby,Barbie,2356.51,Y
+PROD-00416,Cultsport Skipping Rope Series-551,Sports & Fitness,Cultsport,6152.06,Y
+PROD-00417,Fabindia Polo T-Shirt Series-532,Fashion,Fabindia,2784.23,N
+PROD-00418,Minimalist Beard Oil Series-717,Beauty & Personal Care,Minimalist,1191.17,Y
+PROD-00419,Zara Polo T-Shirt Series-397,Fashion,Zara,6915.63,Y
+PROD-00420,boAt Power Bank Series-241,Electronics,boAt,34253.03,Y
+PROD-00421,Penguin Data Engineering Handbook Series-619,Books & Stationery,Penguin,1794.69,Y
+PROD-00422,Plum Beard Oil Series-574,Beauty & Personal Care,Plum,647.09,Y
+PROD-00423,Puma Chinos Series-302,Fashion,Puma,6708.64,Y
+PROD-00424,Penguin Hardcover Notebook Series-749,Books & Stationery,Penguin,2254.84,Y
+PROD-00425,W Denim Jacket Series-746,Fashion,W,8541.04,Y
+PROD-00426,OnePlus Power Bank Series-235,Electronics,OnePlus,42547.59,Y
+PROD-00427,Realme Wireless Earbuds Series-689,Electronics,Realme,59571.47,Y
+PROD-00428,Mee Mee Puzzle Set Series-941,Toys & Baby,Mee Mee,2414.97,Y
+PROD-00429,Zara Sneakers Series-452,Fashion,Zara,5566.52,Y
+PROD-00430,Van Heusen Formal Shirt Series-906,MISC_UNKNOWN,Van Heusen,3293.26,Y
+PROD-00431,Philips Mixer Grinder Series-327,Home & Kitchen,Philips,7213.17,Y
+PROD-00432,Plum Kajal Series-892,Beauty & Personal Care,Plum,448.06,Y
+PROD-00433,Biba Cotton Kurta Series-643,Fashion,Biba,6209.55,Y
+PROD-00434,Funskool Die-Cast Car Pack Series-392,Toys & Baby,Funskool,906.72,Y
+PROD-00435,HP Monitor Series-241,Electronics,HP,66398.66,Y
+PROD-00436,Realme Power Bank Series-200,Electronics,Realme,24048.37,Y
+PROD-00437,Mee Mee Educational Tablet Series-615,Toys & Baby,Mee Mee,6941.94,Y
+PROD-00438,Samsung Wireless Earbuds Series-992,Electronics,Samsung,39183.41,Y
+PROD-00439,Lego Activity Gym Series-810,Toys & Baby,Lego,4359.97,Y
+PROD-00440,Cello Gel Pen Pack Series-176,Books & Stationery,Cello,447.06,Y
+PROD-00441,Nivia Badminton Racket Series-925,Sports & Fitness,Nivia,5533.66,Y
+PROD-00442,HP Smartphone Series-846,Electronics,HP,53571.5,Y
+PROD-00443,Xiaomi Monitor Series-123,fashion ,Xiaomi,52718.54,Y
+PROD-00444,boAt Smartphone Series-169,Electronics,boAt,51909.61,Y
+PROD-00445,Biba Sneakers Series-628,Fashion,Biba,6416.93,Y
+PROD-00446,SG Badminton Racket Series-106,Sports & Fitness,SG,7784.55,Y
+PROD-00447,Van Heusen Hoodie Series-869,Fashion,Van Heusen,5001.45,Y
+PROD-00448,Apple Smartphone Series-344,Electronics,Apple,46505.11,Y
+PROD-00449,Realme Smartwatch Series-265,Electronics,Realme,58619.65,Y
+PROD-00450,Kent Pressure Cooker Series-894,Home & Kitchen,Kent,10840.81,Y
+PROD-00451,boAt Smartphone Series-288,Electronics,boAt,52967.23,Y
+PROD-00452,Boldfit Football Series-654,Sports & Fitness,Boldfit,6939.65,Y
+PROD-00453,OnePlus Laptop Series-908,Electronics,OnePlus,42324.05,Y
+PROD-00454,Bajaj Electric Kettle Series-170,Home & Kitchen,Bajaj,8943.58,Y
+PROD-00455,Decathlon Football Series-783,Sports & Fitness,Decathlon,1023.19,Y
+PROD-00456,Plum Matte Lipstick Series-912,Beauty & Personal Care,Plum,2547.94,Y
+PROD-00457,Camlin Bestseller Novel Series-374,Books & Stationery,Camlin,2131.73,Y
+PROD-00458,Moleskine Finance Guide Series-798,Books & Stationery,Moleskine,2335.16,Y
+PROD-00459,Sony Tablet Series-200,Electronics,Sony,12494.25,N
+PROD-00460,OnePlus Smartphone Series-164,Electronics,OnePlus,31793.1,Y
+PROD-00461,Penguin Data Engineering Handbook Series-891,Books & Stationery,Penguin,1364.01,Y
+PROD-00462,Tata Green Tea Pack Series-376,Grocery & Essentials,Tata,473.35,Y
+PROD-00463,Chicco Die-Cast Car Pack Series-115,Toys & Baby,Chicco,3971.72,Y
+PROD-00464,Sony Tablet Series-417,Electronics,Sony,56808.92,Y
+PROD-00465,Skillmatics Remote Control Car Series-598,Toys & Baby,Skillmatics,2861.92,Y
+PROD-00466,Hot Wheels Board Game Series-815,Toys & Baby,Hot Wheels,1506.81,Y
+PROD-00467,Sony Mechanical Keyboard Series-367,Electronics,Sony,33337.99,Y
+PROD-00468,OnePlus Smartwatch Series-645,Electronics,OnePlus,32036.34,Y
+PROD-00469,Puma Denim Jacket Series-594,Fashion,Puma,6290.11,Y
+PROD-00470,Biba Saree Series-892,Home_Kitchen,Biba,1596.05,Y
+PROD-00471,Xiaomi Power Bank Series-913,Electronics,Xiaomi,56467.95,Y
+PROD-00472,Apple Bluetooth Speaker Series-857,Electronics,Apple,34072.73,Y
+PROD-00473,HarperCollins Data Engineering Handbook Series-595,Books & Stationery,HarperCollins,1989.76,Y
+PROD-00474,Realme Power Bank Series-347,Electronics,Realme,13358.13,Y
+PROD-00475,Rupa Data Engineering Handbook Series-781,Books & Stationery,Rupa,832.31,Y
+PROD-00476,OnePlus Tablet Series-743,Electronics,OnePlus,21865.86,Y
+PROD-00477,Cello Gel Pen Pack Series-858,Books & Stationery,Cello,1806.46,Y
+PROD-00478,Xiaomi Smartwatch Series-290,Electronics,Xiaomi,9106.04,Y
+PROD-00479,HP Smartwatch Series-397,Electronics,HP,50015.55,Y
+PROD-00480,Jaico Planner 2025 Series-657,Books & Stationery,Jaico,1141.66,Y
+PROD-00481,OnePlus Laptop Series-410,Electronics,OnePlus,6162.69,Y
+PROD-00482,Lenovo Tablet Series-174,Electronics,Lenovo,37311.99,Y
+PROD-00483,Allen Solly Denim Jacket Series-107,Fashion,Allen Solly,6707.99,N
+PROD-00484,The Derma Co Hair Mask Series-298,N/A,The Derma Co,2323.86,Y
+PROD-00485,Fortune Green Tea Pack Series-446,Grocery & Essentials,Fortune,391.19,Y
+PROD-00486,Samsung Bluetooth Speaker Series-970,Electronics,Samsung,53747.15,Y
+PROD-00487,Fisher-Price Remote Control Car Series-594,Toys & Baby,Fisher-Price,6209.6,Y
+PROD-00488,Xiaomi USB-C Charger Series-741,Electronics,Xiaomi,18733.91,N
+PROD-00489,Camlin Art Marker Set Series-575,Books & Stationery,Camlin,1440.51,Y
+PROD-00490,Saffola Cold Pressed Oil 1L Series-627,Grocery & Essentials,Saffola,1423.75,Y
+PROD-00491,HP Smartwatch Series-363,Electronics,HP,49001.38,Y
+PROD-00492,Lakme Sunscreen SPF 50 Series-526,Beauty & Personal Care,Lakme,2470.89,Y
+PROD-00493,Lakme Hair Mask Series-859,Beauty & Personal Care,Lakme,1865.4,Y
+PROD-00494,Nescafe Filter Coffee Series-671,Grocery & Essentials,Nescafe,259.37,Y
+PROD-00495,Adidas Cricket Bat Series-864,Sports & Fitness,Adidas,5410.74,Y
+PROD-00496,Bajaj Steam Iron Series-805,Home & Kitchen,Bajaj,2127.7,Y
+PROD-00497,Organic India Almonds 500g Series-831,Grocery & Essentials,Organic India,1300.07,Y
+PROD-00498,HP Laptop Series-169,Electronics,HP,49929.98,N
+PROD-00499,Organic India Oats 1kg Series-865,Grocery & Essentials,Organic India,1220.69,Y
+PROD-00500,Puma Saree Series-537,Fashion,Puma,2407.15,Y
+PROD-00501,Skillmatics Soft Plush Toy Series-677,Toys & Baby,Skillmatics,4106.59,Y
+PROD-00502,Camlin Planner 2025 Series-772,Books & Stationery,Camlin,377.5,Y
+PROD-00503,Xiaomi Smartwatch Series-744,Electronics,Xiaomi,9751.21,Y
+PROD-00504,Cultsport Protein Shaker Series-690,Sports & Fitness,Cultsport,6671.76,Y
+PROD-00505,Nivea Moisturiser Series-847,Beauty & Personal Care,Nivea,1525.89,Y
+PROD-00506,Organic India Whole Wheat Atta 10kg Series-964,Grocery & Essentials,Organic India,437.98,Y
+PROD-00507,HP Mechanical Keyboard Series-347,Electronics,HP,74239.75,Y
+PROD-00508,Boldfit Yoga Mat Series-637,Sports & Fitness,Boldfit,9332.53,Y
+PROD-00509,Sony Bluetooth Speaker Series-542,INVALID_CAT,Sony,2984.14,Y
+PROD-00510,Jaico Exam Prep Book Series-624,Books & Stationery,Jaico,1030.85,Y
+PROD-00511,W Denim Jacket Series-856,Fashion,W,4945.49,Y
+PROD-00512,Apple Tablet Series-983,Electronics,Apple,66854.1,Y
+PROD-00513,Amul Spice Combo Series-471,Grocery & Essentials,Amul,1685.9,N
+PROD-00514,Puma Polo T-Shirt Series-484,Beauty&Care,Puma,7743.25,Y
+PROD-00515,OnePlus Laptop Series-678,Electronics,OnePlus,19260.48,Y
+PROD-00516,Nescafe Green Tea Pack Series-274,Grocery & Essentials,Nescafe,1111.62,Y
+PROD-00517,Lenovo Wireless Earbuds Series-527,Electronics,Lenovo,3033.81,Y
+PROD-00518,Noise Tablet Series-279,Electronics,Noise,21073.04,Y
+PROD-00519,Maybelline Sunscreen SPF 50 Series-655,Beauty & Personal Care,Maybelline,2337.36,Y
+PROD-00520,OnePlus Smartwatch Series-476,Electronics,OnePlus,19553.37,Y
+PROD-00521,Sony Bluetooth Speaker Series-574,Electronics,Sony,17408.09,Y
+PROD-00522,Realme Tablet Series-784,Electronics,Realme,54907.2,Y
+PROD-00523,Levi's Cotton Kurta Series-618,Fashion,Levi's,5293.59,Y
+PROD-00524,Forest Essentials Beard Oil Series-853,Beauty & Personal Care,Forest Essentials,1089.92,Y
+PROD-00525,Bajaj Dinner Set Series-702,Home & Kitchen,Bajaj,4341.5,Y
+PROD-00526,Pampers Baby Diapers Pack Series-865,Toys & Baby,Pampers,5742.65,Y
+PROD-00527,boAt Tablet Series-867,Electronics,boAt,16893.85,Y
+PROD-00528,Moleskine Fountain Pen Series-738,Books & Stationery,Moleskine,826.92,Y
+PROD-00529,Milton Bed Sheet Set Series-151,Home & Kitchen,Milton,12796.04,Y
+PROD-00530,Saffola Green Tea Pack Series-261,Grocery & Essentials,Saffola,685.9,Y
+PROD-00531,Borosil Electric Kettle Series-453,Home & Kitchen,Borosil,1711.97,Y
+PROD-00532,Xiaomi Laptop Series-690,Electronics,Xiaomi,8786.48,Y
+PROD-00533,Puma Hoodie Series-179,Fashion,Puma,5460.18,Y
+PROD-00534,Dabur Cow Ghee 1L Series-550,Grocery & Essentials,Dabur,526.4,Y
+PROD-00535,Xiaomi Wireless Earbuds Series-563,Electronics,Xiaomi,60173.59,Y
+PROD-00536,Samsung Wireless Earbuds Series-127,Electronics,Samsung,64487.29,Y
+PROD-00537,Aashirvaad Whole Wheat Atta 10kg Series-784,Grocery & Essentials,Aashirvaad,397.72,Y
+PROD-00538,Reebok Badminton Racket Series-828,Sports & Fitness,Reebok,8695.14,Y
+PROD-00539,Pigeon Induction Cooktop Series-751,Home & Kitchen,Pigeon,3485.18,Y
+PROD-00540,Reebok Cricket Bat Series-200,Sports & Fitness,Reebok,9720.89,Y
+PROD-00541,Parker Hardcover Notebook Series-934,Books & Stationery,Parker,1073.47,Y
+PROD-00542,Prestige Bed Sheet Set Series-991,Home & Kitchen,Prestige,12672.17,N
+PROD-00543,Tata Basmati Rice 5kg Series-903,Grocery & Essentials,Tata,1074.3,Y
+PROD-00544,Xiaomi Mechanical Keyboard Series-815,Electronics,Xiaomi,14906.16,Y
+PROD-00545,Realme Smartphone Series-202,Electronics,Realme,2189.54,Y
+PROD-00546,Biotique Hair Mask Series-563,Beauty & Personal Care,Biotique,2176.72,Y
+PROD-00547,Dabur Almonds 500g Series-738,Grocery & Essentials,Dabur,1509.94,Y
+PROD-00548,Sony Power Bank Series-630,Electronics,Sony,61863.98,N
+PROD-00549,Biotique Shampoo Series-263,Beauty & Personal Care,Biotique,1872.66,Y
+PROD-00550,Apple Smartphone Series-482,Electronics,Apple,16190.41,Y
+PROD-00551,Cosco Football Series-879,Sports & Fitness,Cosco,6001.81,Y
+PROD-00552,Lenovo Power Bank Series-754,Electronics,Lenovo,49502.17,Y
+PROD-00553,L'Oreal Matte Lipstick Series-683,Beauty & Personal Care,L'Oreal,754.46,Y
+PROD-00554,Hot Wheels Soft Plush Toy Series-113,Toys & Baby,Hot Wheels,6075.36,N
+PROD-00555,Bajaj Air Fryer Series-788,Home & Kitchen,Bajaj,7147.8,Y
+PROD-00556,Milton Pressure Cooker Series-198,Home & Kitchen,Milton,916.74,Y
+PROD-00557,HP Mechanical Keyboard Series-395,Electronics,HP,23971.64,Y
+PROD-00558,Xiaomi USB-C Charger Series-176,Electronics,Xiaomi,812.23,Y
+PROD-00559,Chicco Die-Cast Car Pack Series-513,Toys & Baby,Chicco,1968.08,Y
+PROD-00560,Moleskine Planner 2025 Series-502,UNKNOWN,Moleskine,1607.99,Y
+PROD-00561,Adidas Dumbbell Set Series-119,Sports & Fitness,Adidas,5047.2,Y
+PROD-00562,Mee Mee Baby Diapers Pack Series-679,Toys & Baby,Mee Mee,6877.37,Y
+PROD-00563,Samsung Power Bank Series-817,Electronics,Samsung,49211.43,Y
+PROD-00564,Yonex Football Series-203,Sports & Fitness,Yonex,353.36,Y
+PROD-00565,Xiaomi Bluetooth Speaker Series-176,Electronics,Xiaomi,36111.09,Y
+PROD-00566,Tata Basmati Rice 5kg Series-393,Grocery & Essentials,Tata,1710.79,Y
+PROD-00567,MDH Cold Pressed Oil 1L Series-533,Grocery & Essentials,MDH,1243.52,Y
+PROD-00568,Nescafe Whole Wheat Atta 10kg Series-994,Grocery & Essentials,Nescafe,1132.14,Y
+PROD-00569,Realme Monitor Series-149,Electronics,Realme,5971.29,Y
+PROD-00570,Parker Sketch Pad Series-463,Books & Stationery,Parker,1729.74,Y
+PROD-00571,Forest Essentials Face Wash Series-592,Beauty & Personal Care,Forest Essentials,492.57,Y
+PROD-00572,Funskool Activity Gym Series-575,Toys & Baby,Funskool,2510.13,Y
+PROD-00573,HRX Polo T-Shirt Series-771,Fashion,HRX,8470.2,N
+PROD-00574,Noise Power Bank Series-981,Electronics,Noise,643.9,Y
+PROD-00575,Scholastic Hardcover Notebook Series-872,Books & Stationery,Scholastic,2215.1,Y
+PROD-00576,Yonex Skipping Rope Series-219,Sports & Fitness,Yonex,4349.07,Y
+PROD-00577,Sony Smartphone Series-125,Electronics,Sony,3457.06,Y
+PROD-00578,Levi's Cotton Kurta Series-751,Fashion,Levi's,4902.81,Y
+PROD-00579,Sony Mechanical Keyboard Series-515,Electronics,Sony,58967.88,Y
+PROD-00580,Cello Finance Guide Series-363,Books & Stationery,Cello,413.68,Y
+PROD-00581,Bajaj Mixer Grinder Series-658,Home & Kitchen,Bajaj,2361.07,Y
+PROD-00582,Noise Wireless Earbuds Series-355,Electronics,Noise,7475.83,Y
+PROD-00583,Apple Smartphone Series-226,Electronics,Apple,31472.05,Y
+PROD-00584,Xiaomi USB-C Charger Series-272,Electronics,Xiaomi,69064.27,Y
+PROD-00585,Levi's Saree Series-745,Fashion,Levi's,7594.37,Y
+PROD-00586,Fisher-Price Educational Tablet Series-597,Toys & Baby,Fisher-Price,3254.72,Y
+PROD-00587,Lego Die-Cast Car Pack Series-822,Toys & Baby,Lego,5668.97,Y
+PROD-00588,Hawkins Pressure Cooker Series-103,Home & Kitchen,Hawkins,3992.12,Y
+PROD-00589,Chicco Puzzle Set Series-937,Toys & Baby,Chicco,5269.93,Y
+PROD-00590,Vector X Dumbbell Set Series-939,Sports & Fitness,Vector X,2828.43,Y
+PROD-00591,Boldfit Cycling Helmet Series-393,Sports & Fitness,Boldfit,2229.59,N
+PROD-00592,OnePlus Wireless Earbuds Series-519,Electronics,OnePlus,16286.54,Y
+PROD-00593,Vector X Yoga Mat Series-927,Sports & Fitness,Vector X,4253.26,Y
+PROD-00594,Pampers Building Blocks Series-929,Toys & Baby,Pampers,6889.46,Y
+PROD-00595,Penguin Art Marker Set Series-849,Books & Stationery,Penguin,873.78,Y
+PROD-00596,Milton Thermal Flask Series-958,Home & Kitchen,Milton,5851.52,Y
+PROD-00597,Sony Bluetooth Speaker Series-412,Electronics,Sony,47780.84,Y
+PROD-00598,Biba Chinos Series-194,Fashion,Biba,2127.46,Y
+PROD-00599,Tata Basmati Rice 5kg Series-435,Grocery & Essentials,Tata,729.77,Y
+PROD-00600,Samsung Smartwatch Series-952,Electronics,Samsung,60071.72,Y

@@ -1,0 +1,69 @@
+{
+  "T01_data_skew": {
+    "issue_id": "T01",
+    "title": "Data Skew (City Distribution & Salting)",
+    "top_city": "Mumbai",
+    "top_city_rows": 39206,
+    "top_city_share_pct": 41.58,
+    "min_city_rows": 3614,
+    "skew_ratio_max_to_min": 10.85,
+    "salt_buckets": 8,
+    "before_naive_sec": 0.2752,
+    "after_salted_sec": 0.3922,
+    "results_identical": true,
+    "diagnosis": "Mumbai holds 41.58% of all order lines (10.85x larger than the smallest city). On a cluster with large data, a single reducer partition receives far more keys (straggler task).",
+    "note": "On a single local machine with ~100k rows and AQE enabled, Spark's partial hash-aggregation already reduces most skew before the shuffle, so salting adds slight overhead at small scale but shines on multi-node clusters with multi-GB skewed joins."
+  },
+  "T02_small_files": {
+    "issue_id": "T02",
+    "title": "Too Many Small Parquet Files",
+    "before_file_count": 144,
+    "before_size_mb": 4.791,
+    "before_avg_file_kb": 34.07,
+    "before_write_sec": 1.625,
+    "before_read_sec": 0.5081,
+    "after_file_count": 12,
+    "after_size_mb": 3.84,
+    "after_avg_file_kb": 327.68,
+    "after_write_sec": 0.633,
+    "after_read_sec": 0.3181,
+    "file_count_reduction_pct": 91.67,
+    "diagnosis": "Over-partitioning before partitionBy('order_month') created 144 tiny Parquet files. Repartitioning by 'order_month' reduced file count to 12 (91.67% fewer files)."
+  },
+  "T03_T07_join_multiplication": {
+    "issue_id": "T03/T07",
+    "title": "Unexpected Row Multiplication & Inflated Revenue",
+    "baseline_rows": 94289,
+    "baseline_net_sales": 2517679823.81,
+    "before_buggy_rows": 99961,
+    "before_extra_rows_added": 5672,
+    "before_buggy_net_sales": 2670173346.04,
+    "before_sales_inflation": 152493522.23,
+    "before_sales_inflation_pct": 6.06,
+    "after_fixed_rows": 94289,
+    "after_fixed_net_sales": 2517679823.81,
+    "after_row_delta": 0,
+    "after_sales_delta": 0.0,
+    "diagnosis": "Direct join with payments multiplied orders by +5672 rows and inflated net_sales by Rs 152,493,522.23. Pre-aggregating payments to order_id grain restored exact row count and exact net_sales."
+  },
+  "T05_broadcast_join": {
+    "issue_id": "T05",
+    "title": "Slow Large-to-Small Join (Sort-Merge vs Broadcast Hash Join)",
+    "before_strategy": "SortMergeJoin (broadcast disabled)",
+    "before_sec": 0.685,
+    "after_strategy": "BroadcastHashJoin (broadcast products dim)",
+    "after_sec": 0.5523,
+    "speedup_ratio": 1.24,
+    "plan_contains_broadcast_after": true,
+    "plan_contains_smj_before": true
+  },
+  "T08_rerun_duplicates": {
+    "issue_id": "T08",
+    "title": "Rerun Duplicate Prevention (Append vs Idempotent Overwrite)",
+    "single_batch_rows": 5000,
+    "before_append_twice_rows": 10000,
+    "before_duplicate_inflation": 5000,
+    "after_idempotent_twice_rows": 5000,
+    "after_duplicate_inflation": 0
+  }
+}

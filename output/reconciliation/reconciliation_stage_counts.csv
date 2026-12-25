@@ -1,0 +1,6 @@
+dataset,source_rows,accepted_rows,rejected_rows,accounted_delta,status,explanation
+orders,101500,94289,7211,0,PASS,All source rows accounted for (accepted + rejected = source).
+customers,12000,12000,0,0,PASS,All source rows accounted for (accepted + rejected = source).
+products,600,600,0,0,PASS,All source rows accounted for (accepted + rejected = source).
+payments,62327,62040,287,0,PASS,All source rows accounted for (accepted + rejected = source).
+deliveries,60047,59926,121,0,PASS,All source rows accounted for (accepted + rejected = source).

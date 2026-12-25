@@ -1,0 +1,7 @@
+check_name,expected,actual,difference,status,notes
+Orders Raw = Clean + Rejected,101500,101500,0,PASS,No raw order row lost during cleansing or deduplication.
+Duplicate Order-Line Keys in Clean Output,0,0,0,PASS,"1500 duplicate (order_id, product_id) rows quarantined to rejected/orders."
+Joined Order Lines vs Clean Order Lines (No Fan-Out),94289,94289,0,PASS,Payments & deliveries aggregated to order_id grain before LEFT JOIN.
+Net Sales Pre-Integration vs Post-Integration,2517679823.81,2517679823.81,0.0,PASS,Exact revenue preservation across multi-table joins.
+Integrated Parquet Read-Back Row Count,94289,94289,0,PASS,Partitioned Parquet read-back matches in-memory integrated DataFrame.
+Integrated Parquet Read-Back Net Sales,2517679823.81,2517679823.81,0.0,PASS,No floating-point or partition loss after Parquet round-trip.

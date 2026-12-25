@@ -1,0 +1,305 @@
+{
+  "orders": {
+    "path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\data\\raw\\orders.csv",
+    "row_count": 101500,
+    "column_count": 9,
+    "corrupt_record_count": 0,
+    "null_counts": {
+      "order_id": 0,
+      "order_date": 100,
+      "customer_id": 1195,
+      "product_id": 773,
+      "quantity": 210,
+      "unit_price": 0,
+      "discount": 0,
+      "channel": 0,
+      "city": 0
+    },
+    "raw_schema": [
+      "order_id:string",
+      "order_date:string",
+      "customer_id:string",
+      "product_id:string",
+      "quantity:string",
+      "unit_price:string",
+      "discount:string",
+      "channel:string",
+      "city:string",
+      "_corrupt_record:string"
+    ],
+    "target_typed_schema": [
+      "order_id:string",
+      "order_date:date",
+      "customer_id:string",
+      "product_id:string",
+      "quantity:int",
+      "unit_price:double",
+      "discount:double",
+      "channel:string",
+      "city:string"
+    ],
+    "sample_records": [
+      {
+        "order_id": "ORD-0060477",
+        "order_date": "2025-10-28",
+        "customer_id": "CUST-011046",
+        "product_id": "PROD-00173",
+        "quantity": "1",
+        "unit_price": "4780.73",
+        "discount": "6075.91",
+        "channel": "Mobile App",
+        "city": "Indore"
+      },
+      {
+        "order_id": "ORD-0029154",
+        "order_date": "2025-10-25",
+        "customer_id": "CUST-011545",
+        "product_id": "PROD-00489",
+        "quantity": "2",
+        "unit_price": "1481.81",
+        "discount": "740.9",
+        "channel": "Mobile App",
+        "city": "Lucknow"
+      },
+      {
+        "order_id": "ORD-0037502",
+        "order_date": "2025-06-27",
+        "customer_id": "CUST-010298",
+        "product_id": "PROD-00099",
+        "quantity": "1",
+        "unit_price": "47299.19",
+        "discount": "0.0",
+        "channel": "Website",
+        "city": "Mumbai"
+      }
+    ]
+  },
+  "customers": {
+    "path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\data\\raw\\customers.csv",
+    "row_count": 12000,
+    "column_count": 6,
+    "corrupt_record_count": 0,
+    "null_counts": {
+      "customer_id": 0,
+      "customer_name": 0,
+      "email": 52,
+      "city": 0,
+      "customer_segment": 0,
+      "registration_date": 2
+    },
+    "raw_schema": [
+      "customer_id:string",
+      "customer_name:string",
+      "email:string",
+      "city:string",
+      "customer_segment:string",
+      "registration_date:string",
+      "_corrupt_record:string"
+    ],
+    "target_typed_schema": [
+      "customer_id:string",
+      "customer_name:string",
+      "email:string",
+      "city:string",
+      "customer_segment:string",
+      "registration_date:date"
+    ],
+    "sample_records": [
+      {
+        "customer_id": "CUST-000001",
+        "customer_name": "Arjun Mukherjee",
+        "email": "arjun.mukherjee1@rediffmail.com",
+        "city": "Mumbai",
+        "customer_segment": "Regular",
+        "registration_date": "2021-03-14"
+      },
+      {
+        "customer_id": "CUST-000002",
+        "customer_name": "Isha Banerjee",
+        "email": "isha.banerjee2@outlook.com",
+        "city": "Lucknow",
+        "customer_segment": "Regular",
+        "registration_date": "2021-10-09"
+      },
+      {
+        "customer_id": "CUST-000003",
+        "customer_name": "Pari Patel",
+        "email": "pari.patel3@hotmail.com",
+        "city": "Nagpur",
+        "customer_segment": "New",
+        "registration_date": "2021-04-12"
+      }
+    ]
+  },
+  "products": {
+    "path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\data\\raw\\products.csv",
+    "row_count": 600,
+    "column_count": 6,
+    "corrupt_record_count": 0,
+    "null_counts": {
+      "product_id": 0,
+      "product_name": 0,
+      "category": 0,
+      "brand": 0,
+      "list_price": 0,
+      "active_flag": 0
+    },
+    "raw_schema": [
+      "product_id:string",
+      "product_name:string",
+      "category:string",
+      "brand:string",
+      "list_price:string",
+      "active_flag:string",
+      "_corrupt_record:string"
+    ],
+    "target_typed_schema": [
+      "product_id:string",
+      "product_name:string",
+      "category:string",
+      "brand:string",
+      "list_price:double",
+      "active_flag:string"
+    ],
+    "sample_records": [
+      {
+        "product_id": "PROD-00001",
+        "product_name": "Maybelline Hair Mask Series-654",
+        "category": "Electronix",
+        "brand": "Maybelline",
+        "list_price": "792.68",
+        "active_flag": "Y"
+      },
+      {
+        "product_id": "PROD-00002",
+        "product_name": "HarperCollins Hardcover Notebook Series-729",
+        "category": "Books & Stationery",
+        "brand": "HarperCollins",
+        "list_price": "2186.42",
+        "active_flag": "Y"
+      },
+      {
+        "product_id": "PROD-00003",
+        "product_name": "Lenovo Wireless Earbuds Series-381",
+        "category": "Electronics",
+        "brand": "Lenovo",
+        "list_price": "6350.7",
+        "active_flag": "Y"
+      }
+    ]
+  },
+  "payments": {
+    "path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\data\\raw\\payments.csv",
+    "row_count": 62327,
+    "column_count": 6,
+    "corrupt_record_count": 0,
+    "null_counts": {
+      "payment_id": 0,
+      "order_id": 0,
+      "payment_date": 0,
+      "payment_method": 0,
+      "payment_amount": 0,
+      "payment_status": 0
+    },
+    "raw_schema": [
+      "payment_id:string",
+      "order_id:string",
+      "payment_date:string",
+      "payment_method:string",
+      "payment_amount:string",
+      "payment_status:string",
+      "_corrupt_record:string"
+    ],
+    "target_typed_schema": [
+      "payment_id:string",
+      "order_id:string",
+      "payment_date:date",
+      "payment_method:string",
+      "payment_amount:double",
+      "payment_status:string"
+    ],
+    "sample_records": [
+      {
+        "payment_id": "PAY-0000001",
+        "order_id": "ORD-0000001",
+        "payment_date": "2025-10-30",
+        "payment_method": "UPI",
+        "payment_amount": "5045.82",
+        "payment_status": "SUCCESS"
+      },
+      {
+        "payment_id": "PAY-0000002",
+        "order_id": "ORD-0000002",
+        "payment_date": "2025-03-02",
+        "payment_method": "UPI",
+        "payment_amount": "8231.74",
+        "payment_status": "SUCCESS"
+      },
+      {
+        "payment_id": "PAY-0000003",
+        "order_id": "ORD-0000003",
+        "payment_date": "2025-12-24",
+        "payment_method": "Net Banking",
+        "payment_amount": "10751.31",
+        "payment_status": "PENDING"
+      }
+    ]
+  },
+  "deliveries": {
+    "path": "C:\\Users\\sasid\\.gemini\\antigravity\\scratch\\QuickCart_PySpark_Project\\data\\raw\\deliveries.csv",
+    "row_count": 60047,
+    "column_count": 6,
+    "corrupt_record_count": 0,
+    "null_counts": {
+      "delivery_id": 0,
+      "order_id": 0,
+      "dispatch_date": 0,
+      "delivery_date": 13825,
+      "delivery_status": 0,
+      "courier_partner": 0
+    },
+    "raw_schema": [
+      "delivery_id:string",
+      "order_id:string",
+      "dispatch_date:string",
+      "delivery_date:string",
+      "delivery_status:string",
+      "courier_partner:string",
+      "_corrupt_record:string"
+    ],
+    "target_typed_schema": [
+      "delivery_id:string",
+      "order_id:string",
+      "dispatch_date:date",
+      "delivery_date:date",
+      "delivery_status:string",
+      "courier_partner:string"
+    ],
+    "sample_records": [
+      {
+        "delivery_id": "DEL-0000001",
+        "order_id": "ORD-0000001",
+        "dispatch_date": "2025-10-30",
+        "delivery_date": "2025-11-03",
+        "delivery_status": "DELIVERED",
+        "courier_partner": "XpressBees"
+      },
+      {
+        "delivery_id": "DEL-0000002",
+        "order_id": "ORD-0000002",
+        "dispatch_date": "2025-03-02",
+        "delivery_date": "2025-03-03",
+        "delivery_status": "DELIVERED",
+        "courier_partner": "Shadowfax"
+      },
+      {
+        "delivery_id": "DEL-0000003",
+        "order_id": "ORD-0000003",
+        "dispatch_date": "2025-12-24",
+        "delivery_date": null,
+        "delivery_status": "DISPATCHED",
+        "courier_partner": "Shadowfax"
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "orders": {
+    "total": 101500,
+    "valid": 94289,
+    "rejected": 7211
+  },
+  "customers": {
+    "total": 12000,
+    "valid": 12000,
+    "rejected": 0,
+    "attribute_issues": 89
+  },
+  "products": {
+    "total": 600,
+    "valid": 600,
+    "rejected": 0,
+    "attribute_issues": 22,
+    "unexpected_categories": 18
+  },
+  "payments": {
+    "total": 62327,
+    "valid": 62040,
+    "rejected": 287
+  },
+  "deliveries": {
+    "total": 60047,
+    "valid": 59926,
+    "rejected": 121
+  },
+  "orders_rejected_by_category": {
+    "INVALID_NUMERIC": 2731,
+    "MALFORMED_DATE": 1012,
+    "NULL_BUSINESS_KEY": 1968,
+    "DUPLICATE_KEY": 1500
+  },
+  "issue_breakdown": [
+    {
+      "source_dataset": "customers",
+      "issue_category": "NULL_ATTRIBUTE",
+      "rejection_reason": "MISSING_EMAIL",
+      "issue_count": 52
+    },
+    {
+      "source_dataset": "customers",
+      "issue_category": "MALFORMED_DATE",
+      "rejection_reason": "MALFORMED_REGISTRATION_DATE",
+      "issue_count": 37
+    },
+    {
+      "source_dataset": "deliveries",
+      "issue_category": "MALFORMED_DATE",
+      "rejection_reason": "DELIVERY_BEFORE_DISPATCH",
+      "issue_count": 121
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "DUPLICATE_KEY",
+      "rejection_reason": "DUPLICATE_ORDER_LINE_KEY",
+      "issue_count": 1500
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "NULL_BUSINESS_KEY",
+      "rejection_reason": "MISSING_CUSTOMER_ID",
+      "issue_count": 1195
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "MALFORMED_DATE",
+      "rejection_reason": "MALFORMED_ORDER_DATE",
+      "issue_count": 1012
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "NULL_BUSINESS_KEY",
+      "rejection_reason": "MISSING_PRODUCT_ID",
+      "issue_count": 773
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "INVALID_NUMERIC",
+      "rejection_reason": "NON_POSITIVE_QUANTITY",
+      "issue_count": 606
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "INVALID_NUMERIC",
+      "rejection_reason": "NEGATIVE_DISCOUNT",
+      "issue_count": 533
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "INVALID_NUMERIC",
+      "rejection_reason": "NON_POSITIVE_UNIT_PRICE",
+      "issue_count": 533
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "INVALID_NUMERIC",
+      "rejection_reason": "DISCOUNT_EXCEEDS_GROSS",
+      "issue_count": 490
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "INVALID_NUMERIC",
+      "rejection_reason": "INVALID_QUANTITY_TYPE",
+      "issue_count": 405
+    },
+    {
+      "source_dataset": "orders",
+      "issue_category": "INVALID_NUMERIC",
+      "rejection_reason": "INVALID_UNIT_PRICE_TYPE",
+      "issue_count": 164
+    },
+    {
+      "source_dataset": "payments",
+      "issue_category": "MALFORMED_DATE",
+      "rejection_reason": "MALFORMED_PAYMENT_DATE",
+      "issue_count": 173
+    },
+    {
+      "source_dataset": "payments",
+      "issue_category": "INVALID_NUMERIC",
+      "rejection_reason": "NON_POSITIVE_PAYMENT_AMOUNT",
+      "issue_count": 114
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "INVALID_NUMERIC",
+      "rejection_reason": "NON_POSITIVE_LIST_PRICE",
+      "issue_count": 4
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:MISC_UNKNOWN",
+      "issue_count": 2
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:UNKNOWN",
+      "issue_count": 2
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:N/A",
+      "issue_count": 2
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:Electronix",
+      "issue_count": 2
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:Home_Kitchen",
+      "issue_count": 2
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:INVALID_CAT",
+      "issue_count": 2
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:Beauty&Care",
+      "issue_count": 2
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:fashion ",
+      "issue_count": 2
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:Grocery!",
+      "issue_count": 1
+    },
+    {
+      "source_dataset": "products",
+      "issue_category": "UNEXPECTED_CATEGORY",
+      "rejection_reason": "UNEXPECTED_CATEGORY:Gadgets",
+      "issue_count": 1
+    }
+  ]
+}

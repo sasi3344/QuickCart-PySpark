@@ -1,0 +1,7 @@
+{
+  "pipeline_name": "QuickCart_Incremental_Orders",
+  "latest_watermark_order_date": "2026-01-01",
+  "latest_batch_id": "BATCH_002_RERUN",
+  "total_rows_in_store": 94292,
+  "idempotent_rerun_verified": true
+}

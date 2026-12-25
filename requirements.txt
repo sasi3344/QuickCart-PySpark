@@ -1,0 +1,12 @@
+# QuickCart PySpark Project Dependencies
+# Tested on Python 3.10 + Java 21 LTS (Windows 10/11)
+
+pyspark==4.2.0
+py4j==0.10.9.9
+pandas==2.3.3
+numpy==2.1.3
+pyarrow==25.0.1
+matplotlib==3.10.9
+pytest==8.3.5
+ipykernel==6.30.1
+nbformat>=5.10.0

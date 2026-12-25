@@ -1,0 +1,11 @@
+metric,count,treatment
+unique_clean_orders,59915,Order-level denominator for payment/delivery reconciliation.
+duplicate_order_line_keys_quarantined,1500,First row kept; duplicates routed to data/processed/rejected/orders.
+order_lines_missing_customer_master,790,Retained via LEFT JOIN with customer_matched_flag=false.
+order_lines_missing_product_master,588,Retained via LEFT JOIN with category_filled='Unknown Product'.
+orders_missing_payment_record,3627,Flagged MISSING_PAYMENT in payment_reconciliation report.
+orphan_payment_orders_no_order,2074,Captured via FULL OUTER JOIN as ORPHAN_PAYMENT_NO_ORDER.
+orders_with_multiple_payments,3678,Aggregated to 1 row per order_id (retry/split tracked) — prevents revenue inflation.
+orders_missing_delivery_record,2872,Flagged MISSING_DELIVERY in delivery_reconciliation report.
+orphan_delivery_orders_no_order,1763,Captured via FULL OUTER JOIN as ORPHAN_DELIVERY_NO_ORDER.
+products_with_unexpected_category,18,Standardised to 'Uncategorised'; raw_category preserved & logged in DQ report.
